@@ -71,6 +71,7 @@ hooks:
 
 extra_javascript:
   - javascripts/noyau.js            # règles communes aux scripts (en premier)
+  - javascripts/menu-mobile.js      # menu mobile ouvert sur toutes les rubriques
   - javascripts/impression.js
   - javascripts/commentaires.js
   - javascripts/editeur-fiche.js
