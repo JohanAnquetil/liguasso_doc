@@ -19,14 +19,14 @@ Bienvenue dans le guide d'utilisation de Ligu'asso pour les **responsables d'ass
 
 ## Comment se déroule une saison ?
 
-1. Vous **renouvelez l'affiliation** de l'association pour la saison, depuis le tableau de bord.
+1. Vous **renouvelez l'affiliation** de l'association depuis le tableau de bord, pendant la campagne de réaffiliation.
 2. Votre fédération départementale **valide l'affiliation**.
-3. Vous **enregistrez vos adhérents**, un par un ou par import de fichier.
-4. Vous **transmettez** ces adhésions à votre fédération, qui les **valide**.
-5. En fin de saison, vous lancez votre **campagne de réadhésion** et renouvelez l'affiliation pour la saison suivante.
+3. Vous **enregistrez vos adhérents**, un par un ou par import de fichier, et vous les **transmettez** à la fédération.
+4. La fédération **valide les adhésions**.
+5. Pour la saison suivante, une **campagne de réadhésion** invite vos adhérents à renouveler.
 
 !!! tip "À retenir"
-    Sur Ligu'asso, l'association **saisit et transmet** ; c'est la fédération départementale qui **valide**. Pour toute question sur votre affiliation, vos identifiants ou une validation, votre premier contact est votre fédération départementale.
+    L'association **saisit et transmet** ; la fédération départementale **valide**. Pour une question sur l'affiliation, les identifiants ou une validation, adressez-vous d'abord à votre fédération.
 
 ## Les mots à connaître
 

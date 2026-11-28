@@ -17,11 +17,10 @@ L'écran **Campagne de ré-affiliation** liste les campagnes. Filtrez par **Code
 
 1. Cliquez sur **Nouvelle campagne**.
 2. Renseignez les champs obligatoires :
-    - **Code** : un identifiant court, par exemple `REAFF-2027` ;
-    - **Libellé** : le nom de la campagne ;
-    - **Saison** : la saison à laquelle les associations sont invitées à se réaffilier ;
+    - **Code** et **Libellé**, qui identifient la campagne ;
+    - **Saison** : la saison de réaffiliation ;
     - **Sujet du mail** : l'objet du mail reçu par les associations.
-3. Personnalisez le texte du mail : un modèle est proposé par défaut.
+3. Personnalisez si besoin le mail envoyé : un modèle est proposé par défaut.
 4. Cliquez sur **Suivant**.
 
 ![Paramétrage du mail](img/dep-campagne-mail.png)

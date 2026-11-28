@@ -5,13 +5,9 @@
 
 La fédération peut enregistrer une adhésion pour le compte d'une association. Pour de nombreuses adhésions, préférez l'[import de fichier](adhesions-import.md).
 
-## Avant de commencer
-
-L'association doit être **affiliée et validée pour la saison** de l'adhésion.
-
 ## Remplir le parcours d'adhésion
 
-Le parcours dépend de la fédération concernée. À la première étape, choisissez l'association.
+Le parcours dépend de la fédération : Ligue (secteur socioculturel), UFOLEP ou USEP. À la première étape, choisissez l'association.
 
 === "Ligue (socioculturel)"
 
@@ -19,7 +15,7 @@ Le parcours dépend de la fédération concernée. À la première étape, chois
 
 === "UFOLEP"
 
-    Les étapes **Adhésion** et **Informations personnelles** sont les mêmes que pour la Ligue (socioculturel). Les étapes propres à l'UFOLEP suivent.
+    Les étapes **Adhésion** et **Informations personnelles** sont les mêmes que pour la Ligue. Les étapes propres à l'UFOLEP suivent.
 
     --8<-- "parcours-adhesion-ufolep.md"
 
@@ -27,8 +23,8 @@ Le parcours dépend de la fédération concernée. À la première étape, chois
 
     --8<-- "parcours-adhesion-usep.md"
 
-## Vérifier et valider l'adhésion
+## Enregistrer et valider l'adhésion
 
-Sur le résumé, vérifiez les informations et les activités, puis enregistrez. Contrairement à une association, la fédération peut **valider l'adhésion directement**, sans étape de transmission.
+Sur le résumé, vérifiez les informations et les activités, puis enregistrez. Si tout est correct, vous pouvez **valider l'adhésion** directement.
 
 ![Résumé de l'adhésion](img/nouvelle-adhesion-resume.png)

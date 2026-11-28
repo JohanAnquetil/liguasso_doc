@@ -3,43 +3,32 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Affiliation**, puis sur **Gérer les affiliations**.
 
-L'écran **Gérer les affiliations** donne une vue d'ensemble des associations de votre département. C'est ici que vous **validez** les affiliations transmises par les associations, et que vous créez, modifiez ou réaffiliez une association.
+L'écran **Gérer les affiliations** donne une vue d'ensemble des associations affiliées à votre fédération. C'est là que vous les recherchez, les modifiez et validez leur affiliation.
 
 ![Menu Affiliation](img/dep-affiliations-menu.png)
 
 ## Rechercher une association
 
-1. Dans le bloc **Recherche**, saisissez le nom ou le numéro de l'**Association**.
-2. Filtrez si besoin par **État** (voir la liste plus bas).
+1. Dans le bloc **Recherche**, saisissez le nom de l'**Association**.
+2. Filtrez si besoin par **État**.
 3. Cliquez sur **Rechercher**. **Recherche Avancée** propose d'autres critères.
 
 ![Gérer les affiliations](img/dep-affiliations-gerer.png)
 
+Le filtre **État** propose : **A réaffilier**, **Affiliation en cours**, **Modification en cours**, **Transmise non imprimée**, **A valider doc papier**, **A valider doc scanné**, **A valider doc électro**, **Toute à valider**, **Validée**, **Dévalidée** et **Suspendue**. Pour retrouver toutes les affiliations qui attendent votre validation, choisissez **Toute à valider**.
+
 ## Agir sur une affiliation
 
-Les icônes de la colonne **Actions** permettent de **visualiser** l'affiliation, la **modifier**, la **valider**, **annuler les modifications** en cours, **imprimer le bulletin** et consulter son **historique**.
+Les icônes de la colonne **Actions** permettent de visualiser l'affiliation, de la modifier, de la **valider**, d'annuler les modifications en cours, de consulter son historique et d'imprimer le **Bulletin d'affiliation**.
+
+L'icône **Annuler / Dévalider / Suspendre / Supprimer** regroupe les actions qui retirent ou interrompent une affiliation : annuler, dévalider, **suspendre** ou supprimer. Une affiliation suspendue apparaît à l'état **Suspendue** dans le filtre **État**.
 
 Pour créer une affiliation, cliquez sur **Nouvelle affiliation**, en haut à droite. → [Créer une affiliation](affiliations-creer.md)
 
 ![Bouton Nouvelle affiliation](img/dep-affiliation-bouton.png)
 
-## Les états d'une affiliation
-
-Le filtre **État** propose :
-
-| État | Signification |
-|---|---|
-| **A réaffilier** | Association affiliée la saison précédente, pas encore réaffiliée |
-| **Affiliation en cours** | Parcours d'affiliation commencé, pas encore terminé |
-| **Modification en cours** | Modification de l'affiliation commencée, pas encore terminée |
-| **Transmise non imprimée** | Affiliation transmise, bulletin pas encore imprimé |
-| **A valider doc papier** / **doc scanné** / **doc électro** | Affiliation transmise avec un bulletin papier, scanné ou signé électroniquement, à valider par la fédération |
-| **Toute à valider** | Toutes les affiliations à valider, quel que soit le mode de transmission |
-| **Validée** | Affiliation validée pour la saison |
-| **Dévalidée** / **Suspendue** | Validation annulée, ou affiliation suspendue |
-
 ## Une affiliation n'apparaît pas ?
 
 - **Elle vient d'être validée** : elle peut mettre quelques secondes à s'afficher. Actualisez la page.
 - **Le parcours n'a pas été finalisé** : voir [Corriger une affiliation](affiliations-corriger.md).
-- **Le siège de l'association n'est pas dans votre département** : elle n'apparaît pas automatiquement chez vous. Aucune dérogation n'est possible pour les affiliations USEP et socioculturelles.
+- **Le siège de l'association n'est pas domicilié dans votre département** : elle n'apparaît pas automatiquement. Aucune dérogation n'est possible pour les affiliations USEP et socioculturelles.

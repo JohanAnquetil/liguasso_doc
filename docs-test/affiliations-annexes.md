@@ -7,19 +7,19 @@
 
 ## Consulter les documents d'affiliation
 
-L'écran **Documents d'affiliation pour la saison en cours** regroupe les documents liés aux affiliations de votre fédération pour la saison. S'il n'y en a pas, le message **Aucun document n'a été trouvé pour cette saison** s'affiche.
+Cet écran regroupe les documents liés aux affiliations de votre fédération pour la saison en cours.
 
 ![Menu Documents d'affiliation](img/dep-documents-menu.png)
 
-## Créer une section ou une école pour une association
+## Créer une section ou une école
 
-Une **section** regroupe les adhérents d'une même pratique (par exemple Football) ; une **école** regroupe les élèves d'un établissement, pour une association USEP.
+Une association peut se découper en **sections**, par type de pratique (par exemple Football), ou en **écoles**.
 
 1. Dans **Gérer les sections**, recherchez l'association concernée.
 2. Cliquez sur **+ Nouvelle Section / École**, en haut à droite.
-3. Renseignez le **Nom** (obligatoire).
-4. Pour une école, ajoutez le **Code UAI** et cochez les options utiles : **Principale**, **Avec classe élémentaire**, **Avec classe maternelle**.
-5. Si besoin, désignez un correspondant avec **Sélectionnez un correspondant** (facultatif).
+3. Saisissez le **Nom**, seul champ obligatoire.
+4. Pour une école, renseignez le **Code UAI** et activez selon le cas **Principale**, **Avec classe élémentaire** ou **Avec classe maternelle**.
+5. Pour désigner un responsable, cliquez sur **Sélectionnez un correspondant** (facultatif).
 6. Cliquez sur **Valider**.
 
 ![Menu Gérer les sections](img/dep-sections-menu.png)
@@ -32,6 +32,5 @@ Une **section** regroupe les adhérents d'une même pratique (par exemple Footba
 
 Dans **Gérer les écoles**, choisissez la **Saison** et l'**Association**, puis cliquez sur **Afficher**.
 
-## À savoir
-
-Les classes et les écoles doivent être à jour **avant** d'importer des élèves USEP, car l'import se fait classe par classe. → [Importer un fichier d'adhésions](adhesions-import.md)
+!!! tip "Avant d'importer des élèves"
+    L'import des élèves USEP se fait classe par classe : vérifiez d'abord que les écoles et les classes de l'association sont à jour. Voir [Importer un fichier d'adhésions](adhesions-import.md).

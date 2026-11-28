@@ -3,54 +3,39 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Adhésion**, puis sur **Campagne de ré-adhésion**.
 
-Une campagne de réadhésion envoie un mail à vos adhérents de la saison précédente pour leur proposer de renouveler leur adhésion, sans qu'ils aient à refaire toute l'inscription.
+Une campagne de réadhésion envoie un mail à vos adhérents pour leur proposer de renouveler leur adhésion depuis leur espace, sans refaire toute l'inscription.
 
-## Avant de commencer
-
-!!! warning "Votre association doit être affiliée"
-    L'association doit être **affiliée et validée par sa fédération pour la nouvelle saison**. Sinon, les adhésions de la nouvelle saison ne peuvent pas être enregistrées.
-
-## Retrouver une campagne
-
-L'écran **Campagne de ré-adhésion** liste vos campagnes. Le bloc **Recherche** permet de filtrer par **Code**, **Libellé** ou **Saison**, puis de cliquer sur **Rechercher**.
-
-![Campagnes de ré-adhésion](img/campagne-liste.png)
+!!! warning "Avant de commencer"
+    L'association doit être affiliée pour la saison de la campagne.
 
 ## Créer la campagne
 
 1. Cliquez sur **Nouvelle campagne**, en haut à droite.
-2. Renseignez les champs obligatoires :
-    - **Code** : un identifiant court, par exemple `READH-2027` ;
-    - **Libellé** : le nom de la campagne ;
-    - **Saison** : la saison pour laquelle vous invitez à réadhérer ;
-    - **Sujet du mail** : l'objet du mail reçu par les adhérents.
-3. Personnalisez le texte du mail.
+2. Renseignez les champs obligatoires : **Code** et **Libellé**, qui identifient la campagne, **Saison** et **Sujet du mail**.
+3. Personnalisez le texte du mail. Les mots entre accolades, comme **{PRENOM}**, **{NOM}** ou **{NOMASSOC}**, sont remplacés par les informations de chaque destinataire.
 4. Cliquez sur **Suivant**.
 
 ![Nouvelle campagne](img/campagne-nouvelle.png)
 
 ## Choisir les destinataires
 
-Sélectionnez les adhérents à qui envoyer la campagne, puis passez à l'étape suivante.
+La liste **Adhérents disponibles** présente les adhérents qui peuvent recevoir la campagne. Faites-les passer dans **Adhérents sélectionnés** avec **Ajouter sélection** (les adhérents cochés) ou **Ajouter tout**, puis cliquez sur **Suivant**.
 
 ![Sélection des destinataires](img/campagne-destinataires.png)
 
 !!! note "Qui peut recevoir la campagne ?"
-    Seuls les adhérents qui **n'ont pas encore réadhéré et qui ne sont pas en cours de réadhésion** peuvent la recevoir. Un adhérent sans adresse mail ne la reçoit pas.
+    Seuls les adhérents qui n'ont pas encore réadhéré et qui ne sont pas en cours de réadhésion peuvent la recevoir.
 
 ## Vérifier et envoyer
 
-Le récapitulatif affiche la campagne et ses destinataires. Vérifiez-les, puis validez pour envoyer les mails.
+Vérifiez le récapitulatif de la campagne, puis validez.
 
 ![Vérification](img/campagne-verification.png)
 
-## Suivre la campagne
+## Suivre les campagnes
 
-Une fois la campagne envoyée, son suivi indique le nombre de mails envoyés, de campagnes ouvertes et d'adhérents en attente de réadhésion.
+En haut de l'écran **Campagne de ré-adhésion**, trois compteurs indiquent le nombre de **Campagnes ouvertes**, d'**Adhérents en attente** et de **Mails envoyés**.
+
+Le bloc **Recherche** permet de retrouver une campagne par **Code**, **Libellé** ou **Saison**. Pour chaque campagne, le tableau indique notamment le nombre d'adhérents, de traités et d'erreurs, et son état.
 
 ![Suivi des campagnes](img/campagne-suivi.png)
-
-## Voir aussi
-
-- [Rechercher et gérer les adhésions](adherents-gerer.md) : suivre les réadhésions reçues.
-- [Ça ne marche pas comme prévu](probleme.md) : un adhérent n'a pas reçu la campagne.

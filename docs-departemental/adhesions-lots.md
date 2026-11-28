@@ -3,54 +3,48 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Adhésion**, puis sur **Lots**.
 
-Un **lot** est un ensemble d'adhésions traitées ensemble. Il est créé automatiquement à chaque **import de fichier** (`.xls`, `.xlsx` ou `.csv`), et vous pouvez en créer un vous-même pour [valider des adhésions en masse](adhesions-valider.md).
-
-Les adhésions importées ne s'affichent pas dans **Gérer les adhésions** : c'est ici qu'on les retrouve et qu'on les valide.
+Un **lot** est un ensemble d'adhérents importés depuis un fichier Excel ou CSV (`.xls`, `.xlsx` ou `.csv`). Tant qu'elles ne sont pas validées, les adhésions issues d'un import ne se trouvent pas dans **Gérer les adhésions**, mais ici. Vous pouvez aussi créer un lot vous-même pour [valider des adhésions en masse](adhesions-valider.md).
 
 ![Liste des lots](img/dep-lots.png)
 
 ## Lire la liste des lots
 
-Pour chaque lot, le tableau indique son **ID**, son **Libellé**, l'**Association**, le nombre d'adhésions (**Nb adhes.**, **Nb adhes. validées**, **Nb adhes. refusées**), et les dates et auteurs de création (**Créé le**), de transfert (**Transfert le**) et de validation (**Validé le**).
+Pour chaque lot, le tableau indique :
+
+- son numéro (**ID**), son **Libellé** et l'**Association** ;
+- le nombre d'adhésions (**Nb adhes.**), dont les validées (**Nb adhes. validées**) et les refusées (**Nb adhes. refusées**) ;
+- les dates de création (**Créé le**), de transfert (**Transfert le**) et de validation (**Validé le**), avec leur auteur (**par**).
 
 Par défaut, seuls les lots en cours sont affichés. Cochez **Afficher l'historique des lots validés** pour voir aussi les lots déjà validés.
 
-![Lots](img/dep-lots-liste.png)
+Dans la colonne **Actions**, chaque lot propose trois icônes : **Visualiser** (l'œil), **Supprimer** et **Valider**.
 
-La colonne **Actions** propose trois icônes : **Visualiser** (œil), **Supprimer** et **Valider**.
+![Lots](img/dep-lots-liste.png)
 
 ## Valider les adhésions d'un lot
 
-Quel que soit leur état, les adhésions d'un lot se valident depuis cet écran.
+Quel que soit l'état des adhésions importées, vous pouvez les valider depuis cet écran. Cliquez sur l'icône **Visualiser** : la liste des adhésions du lot s'affiche.
 
-1. Cliquez sur l'icône **Visualiser**, en forme d'œil : la liste des adhésions du lot s'affiche.
-2. Choisissez ce que vous validez :
+![Adhésions d'un lot](img/dep-lot-adhesions.png)
 
-=== "Une partie du lot"
+=== "Valider une partie du lot"
 
     Cochez les adhésions concernées, puis cliquez sur **Valider les éléments sélectionnés**.
 
     ![Valider une sélection](img/dep-lot-valider.png)
 
-=== "Tout le lot"
+=== "Valider tout le lot"
 
     Cliquez sur **Tout sélectionner**, en haut à gauche, puis sur **Tout valider**.
 
-![Adhésions d'un lot](img/dep-lot-adhesions.png)
-
-Un message confirme la validation.
+Dans les deux cas, un message confirme la validation.
 
 ![Message de validation](img/dep-lot-message.png)
 
-Les adhésions validées sont marquées comme telles dans le lot, qui garde l'historique complet.
+Les adhésions validées sont signalées comme telles dans le lot, qui conserve la liste complète.
 
 ![Lot validé](img/dep-lot-valide.png)
 
-Une fois validées, elles sont aussi visibles dans **Gérer les adhésions**, en recherchant l'association concernée.
+Une fois validées, elles apparaissent dans **Gérer les adhésions** à l'état **validée** : recherchez l'association concernée.
 
 ![Retrouver les adhésions](img/dep-lot-retrouver.png)
-
-## Voir aussi
-
-- [Valider des adhésions en masse](adhesions-valider.md)
-- [Importer un fichier d'adhésions](adhesions-import.md)

@@ -45,8 +45,9 @@ test.describe('Éditeur visuel', () => {
     await expect(diff.locator('.plus', { hasText: '- Premier point' })).toBeVisible();
     await expect(diff.locator('.plus', { hasText: '- Second point' })).toBeVisible();
     await expect(diff.locator('.moins', { hasText: 'img/dep-lots-liste.png' })).toBeVisible();
-    // rien d'autre n'a bougé : seulement 1 ligne retirée pour le paragraphe et 1 pour la capture
-    await expect(diff.locator('.moins')).toHaveCount(2);
+    // rien d'autre n'a bougé : seulement 1 ligne de texte retirée pour le paragraphe et 1 pour la capture
+    // (une ligne vide voisine peut aussi apparaître dans le diff, selon la place de la capture)
+    await expect(diff.locator('.moins').filter({ hasText: /\S{3}/ })).toHaveCount(2);
   });
 
   test('aller-retour par le mode avancé sans rien changer : refusé car identique', async ({ visiteur }) => {

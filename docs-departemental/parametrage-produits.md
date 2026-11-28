@@ -3,7 +3,7 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Paramétrage**, puis sur **Facturation**, puis sur **Gestion des produits**.
 
-Les **produits** sont les lignes que vous facturez aux associations : affiliations, adhésions, cotisations, prestations diverses. Un produit doit exister ici pour pouvoir être ajouté à une facture.
+Les **produits** sont les lignes que vous facturez aux associations : adhésions, cotisations, prestations diverses.
 
 ## Retrouver un produit
 
@@ -24,7 +24,7 @@ Les **produits** sont les lignes que vous facturez aux associations : affiliatio
 2. **Bloc Produit** : renseignez le **Code Produit**, le **Libellé Produit**, la **Structure** et la **Saison** (tous obligatoires). Le libellé est celui qui apparaît sur la facture : choisissez-le clair pour l'association.
 3. **Bloc Tarifs** : choisissez le niveau du tarif (**National**, **Départemental** ou **Assurantiel**) et la **Famille de tarif** (obligatoire). Le **Type de tarif** (**FORFAIT**, **TRANCHE**, **UNITAIRE**) et la **Tranche d'âge** sont facultatifs.
 4. **Bloc Produits associés** (facultatif) : sélectionnez un produit dans la liste, puis cliquez sur **+** pour l'ajouter. Le **Total Produit** se calcule automatiquement.
-5. Cliquez sur **Valider**.
+5. Enregistrez le produit.
 
 ![Création d'un produit](img/dep-produits-creation.png)
 

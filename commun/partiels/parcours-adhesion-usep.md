@@ -1,19 +1,19 @@
 !!! note "Élèves et adultes"
-    Les **élèves** peuvent être enregistrés un par un ou par import de fichier, classe par classe. Une **licence USEP adulte** s'enregistre uniquement un par un, avec ce parcours.
+    Les **élèves** s'enregistrent un par un ou par import de fichier. Une **licence USEP adulte** s'enregistre uniquement un par un, avec ce parcours.
 
-    - Les adultes licenciés sont soumis au **contrôle d'honorabilité**.
-    - Leur nom, leur prénom et leur date de naissance doivent être **exactement** ceux de leur état civil.
+    - Les adultes sont soumis au **contrôle d'honorabilité**.
+    - Leur état civil doit être saisi **exactement** comme sur leurs papiers d'identité.
 
-Les étapes **Adhésion** et **Informations personnelles** sont les mêmes que pour le parcours Ligue (socioculturel). Les étapes propres à l'USEP suivent.
+Les étapes **Adhésion** et **Informations personnelles** sont les mêmes que pour la Ligue. Les étapes propres à l'USEP suivent.
 
 ### Étape USEP — École de rattachement
 
-Rattachez si besoin l'adulte à l'une des écoles de l'association. Cette étape rappelle aussi les garanties d'assurance comprises dans la licence USEP.
+Rattachez si besoin l'adulte à l'une des écoles de l'association. Cette étape rappelle aussi les informations d'assurance de la licence USEP.
 
 ![Étape USEP](img/usep-licence-ecole.png)
 
 ### Étape USEP — Honorabilité
 
-Tout adulte titulaire d'une licence USEP fait l'objet d'un contrôle d'honorabilité par les services de l'État. Vérifiez que l'état civil saisi est exact : une erreur bloque ou retarde le contrôle.
+Tout adulte titulaire d'une licence USEP est soumis au contrôle d'honorabilité, effectué par les services de l'État. Pour faciliter ce contrôle, l'état civil saisi doit être identique à celui de la personne.
 
 ![Étape Honorabilité](img/usep-licence-honorabilite.png)
