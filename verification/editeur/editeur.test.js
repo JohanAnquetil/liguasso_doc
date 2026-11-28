@@ -157,3 +157,38 @@ test('changer le niveau d\'un titre', () => {
   Object.assign(m.blocs[1], { niveau: 3, modifie: true });
   assert.equal(E.ecrire(m), '# T\n\n### Section\n');
 });
+
+test('vidéo sans durée ni résumé : relue et réécrite proprement', () => {
+  const md = '# T\n\n!!! video "Court"\n    https://youtu.be/lMVnP_gSw5U\n';
+  const m = E.lire(md);
+  const v = m.blocs[1];
+  assert.deepEqual([v.type, v.duree, v.resume], ['video', '', '']);
+  assert.equal(E.ecrire(m), md);
+  v.modifie = true;
+  assert.equal(E.ecrire(m), '# T\n\n!!! video "Court"\n    https://www.youtube-nocookie.com/embed/lMVnP_gSw5U\n');
+});
+
+test('nouvelle vidéo : bloc vide, à compléter', () => {
+  const v = E.nouveauBloc('video');
+  assert.deepEqual([v.type, v.titre, v.url, v.duree, v.resume, v.modifie], ['video', '', '', '', '', true]);
+});
+
+test('une vidéo non modifiée n\'est jamais bloquante, même mal écrite', () => {
+  const m = E.lire('# T\n\n!!! video "X"\n    https://exemple.org/pas-youtube\n');
+  assert.equal(E.verifier(m), null);                     // l'équipe corrigera : le contributeur n'y a pas touché
+  m.blocs[1].modifie = true;
+  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube.");
+});
+
+test('une vidéo incomplète dans un onglet ou un encadré est aussi signalée', () => {
+  const m = E.lire('# T\n\n!!! note\n    Texte\n');
+  const v = Object.assign(E.nouveauBloc('video'), { url: 'https://youtu.be/lMVnP_gSw5U' });
+  m.blocs[1].enfants.blocs.push(v);
+  assert.equal(E.verifier(m), 'Donnez un titre à la vidéo.');
+});
+
+test('identifiant YouTube : liens invalides ou vides', () => {
+  for (const lien of ['', null, undefined, 'https://youtu.be/court', 'lMVnP_gSw5U', 'https://www.youtube.com/']) {
+    assert.equal(E.identifiantYoutube(lien), null, String(lien));
+  }
+});
