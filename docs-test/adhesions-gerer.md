@@ -17,7 +17,7 @@ Le menu **Adhésion** regroupe la gestion des adhérents de toutes vos associati
 
 ![Gérer les adhésions](img/dep-adhesions-gerer.png)
 
-Les icônes de la colonne **Actions** permettent de visualiser l'adhésion, de la modifier, de la renouveler et d'imprimer les documents.
+Les icônes de la colonne **Actions** permettent de visualiser l'adhésion, de la modifier, de la renouveler, d'imprimer les documents (**Impressions**, licence ou carte) et de la supprimer. Une adhésion peut aussi être **suspendue** : elle apparaît alors à l'état **suspendue** dans le filtre **État**.
 
 ![Résultat de recherche](img/dep-adhesions-resultat.png)
 

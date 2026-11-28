@@ -19,7 +19,9 @@ Le filtre **État** propose : **A réaffilier**, **Affiliation en cours**, **Mod
 
 ## Agir sur une affiliation
 
-Les icônes de la colonne **Actions** permettent de visualiser l'affiliation, de la modifier, de la **valider**, d'annuler les modifications en cours et de consulter son historique.
+Les icônes de la colonne **Actions** permettent de visualiser l'affiliation, de la modifier, de la **valider**, d'annuler les modifications en cours, de consulter son historique et d'imprimer le **Bulletin d'affiliation**.
+
+L'icône **Annuler / Dévalider / Suspendre / Supprimer** regroupe les actions qui retirent ou interrompent une affiliation : annuler, dévalider, **suspendre** ou supprimer. Une affiliation suspendue apparaît à l'état **Suspendue** dans le filtre **État**.
 
 Pour créer une affiliation, cliquez sur **Nouvelle affiliation**, en haut à droite. → [Créer une affiliation](affiliations-creer.md)
 
