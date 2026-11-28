@@ -16,7 +16,7 @@ Renseignez les informations de la rubrique **Affiliation**, puis sélectionnez l
 
 ## Étape Association
 
-Saisissez les coordonnées et les informations légales de l'association. La **Date de déclaration** de l'association (en préfecture, ou au tribunal judiciaire en Alsace-Moselle) et l'**Objet social** sont obligatoires.
+Saisissez les coordonnées et les informations légales de l'association. La **Date de déclaration** et l'**Objet social** sont obligatoires.
 
 ![Étape Association](img/dep-affiliation-association.png)
 
