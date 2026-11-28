@@ -3,7 +3,7 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Facturation**, puis sur **Facturation et règlement**.
 
-L'écran **Facturation et règlement** regroupe les factures des associations de votre département et le suivi de leur paiement. En haut de l'écran, deux boutons permettent de créer une **facture vierge** ou d'enregistrer un **règlement**.
+L'écran **Facturation et règlement** regroupe les factures des associations de votre département et le suivi de leur règlement. En haut de l'écran, deux boutons permettent de créer une **facture vierge** ou d'enregistrer un **règlement**.
 
 ![Menu Facturation](img/dep-facturation-menu.png)
 
@@ -55,11 +55,11 @@ Une **préfacture** est une facture préparée, déjà remplie avec les produits
 ## Créer une facture vierge
 
 1. Cliquez sur **facture vierge**, en haut de l'écran.
-2. Dans la fenêtre **Sélectionner l'association**, choisissez la **Comptabilité**, la **Saison** et l'**Association**, puis cliquez sur **Rechercher**. Si vous êtes déjà sur les factures d'une association, cette étape est sautée.
+2. Dans la fenêtre **Sélectionner l'association**, choisissez la **Comptabilité**, la **Saison** et l'**Association**, puis cliquez sur **Rechercher**. Si vous êtes déjà sur les factures d'une association, vous arrivez directement sur sa facture.
 3. Bloc **Références** : vérifiez la saison, la comptabilité et l'association. Le champ **Section** permet d'adresser la facture à une section précise de l'association ; **Vos références** accueille une référence libre.
 4. Bloc **Adresse** : vérifiez le **Contact** et l'adresse. Cochez **Envoi par email** et vérifiez l'**Email** pour envoyer la facture par mail.
 5. Ajoutez les produits : sélectionnez chaque produit, vérifiez la **Quantité** et le **Px Unit.**, puis cliquez sur **+**.
-6. Bloc **Réglement** : si la facture est payée tout de suite, choisissez le mode de règlement dans **Réglement de cette facture** ; sinon, laissez **Pas de réglement**.
+6. Bloc **Réglement** : si la facture est réglée en même temps, choisissez le mode de règlement dans **Réglement de cette facture** ; sinon, laissez **Pas de réglement**.
 7. Cliquez sur **Valider la facture**.
 
 ![Nouvelle facture](img/dep-facturation-nouvelle.png)
@@ -77,7 +77,7 @@ Une **préfacture** est une facture préparée, déjà remplie avec les produits
 4. Renseignez la **Date** et le **Mode de réglement** (obligatoires), et si besoin une **Référence** (par exemple le numéro du chèque).
 5. Pour solder une facture précise, indiquez son **Numéro de facture**.
 6. Saisissez le **Montant** (obligatoire) et, si besoin, des **Informations réglement**.
-7. Validez. **Annuler** ferme la fenêtre sans rien enregistrer.
+7. Enregistrez le règlement. **Annuler** ferme la fenêtre sans rien enregistrer.
 
 Le règlement apparaît ensuite dans le compte de l'association, que l'association consulte dans **Comptabilité > Mon compte**.
 

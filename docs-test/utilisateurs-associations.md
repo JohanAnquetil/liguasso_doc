@@ -3,7 +3,7 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Affiliation**, puis sur **Utilisateurs des associations**.
 
-Les associations peuvent gérer elles-mêmes leur affiliation et leurs adhésions sur Ligu'asso. C'est la **fédération** qui leur transmet leur identifiant : aux associations de son choix, ou à celles qui le demandent.
+Les associations peuvent gérer elles-mêmes leur affiliation et leurs adhésions sur Ligu'asso. Chaque fédération transmet les identifiants aux associations de son choix, ou à celles qui en font la demande.
 
 !!! note "Anciens identifiants Affiligue"
     Les identifiants de l'ancienne plateforme Affiligue ne fonctionnent plus. Les associations doivent demander leur identifiant Ligu'asso à leur fédération.
@@ -15,12 +15,12 @@ Les associations peuvent gérer elles-mêmes leur affiliation et leurs adhésion
 
     ![Liste des utilisateurs](img/dep-utilisateurs-liste.png)
 
-3. Copiez l'**Identifiant** de la personne et envoyez-le-lui par mail, depuis votre messagerie.
+3. Copiez l'**Identifiant** de la personne et transmettez-le-lui par mail.
 
     ![Identifiants](img/dep-utilisateurs-identifiants.png)
 
 !!! warning "Limitation connue — septembre 2026"
-    Le bouton d'envoi des identifiants par mail depuis Ligu'asso ne fonctionne pas encore. Utilisez votre messagerie en attendant.
+    Le bouton d'envoi des identifiants par mail depuis Ligu'asso ne fonctionne pas encore. Utilisez votre propre messagerie en attendant.
 
 ## Comment l'association se connecte ensuite
 
@@ -28,13 +28,13 @@ Les associations peuvent gérer elles-mêmes leur affiliation et leurs adhésion
     https://www.youtube-nocookie.com/embed/y3eYdnMkM3Q · 4 min
     Le tuto à envoyer aux associations : première connexion, choix du mot de passe et arrivée sur le tableau de bord.
 
-Expliquez ces étapes à la personne (elles sont aussi dans le guide des associations, fiche « Se connecter ») :
+Ces étapes figurent aussi dans le guide des associations, fiche « Se connecter » :
 
 1. Sur la page de connexion de Ligu'asso, elle clique sur **J'ai oublié mon mot de passe**.
 
     ![Page de connexion](img/dep-utilisateurs-connexion.png)
 
-2. Elle saisit l'identifiant reçu, son nom et son prénom, puis clique sur **Recevoir le mail pour créer mon mot de passe**.
+2. Elle saisit l'identifiant reçu, puis clique sur **Recevoir le mail pour créer mon mot de passe**.
 3. Elle reçoit un mail avec un lien pour créer son mot de passe, puis se connecte avec son identifiant et ce mot de passe.
 
     ![Mail de création](img/dep-utilisateurs-mail.png)

@@ -28,7 +28,7 @@ Tous les filtres sont facultatifs :
 - **Sexe** et **Tranche d'âge** (par exemple **Jeune - Ligue**, **Adulte - Ufolep**, **Enfant - Usep**) ;
 - les interrupteurs **Loisirs**, **Compétitions**, **Officiels**, **Animateurs** et **Dirigeants**, pour ne garder que les adhérents concernés.
 
-Pour l'**USEP**, trois filtres propres au milieu scolaire s'ajoutent : **Ecole** (maternelle ou élémentaire), **Cycle** (**Cycle 1** à **Cycle 3**, **Hors cycle**) et **Niveau** (de la petite section au CM2).
+Pour l'**USEP**, trois filtres propres au milieu scolaire s'ajoutent : **Ecole** (maternelle ou élémentaire), **Cycle** (**Cycle 1** à **Cycle 3**, **Hors cycle**) et **Niveau** (de la petite section au cours moyen, et classes spécifiques).
 
 Les [champs supplémentaires](parametrage-champs.md) de votre fédération apparaissent aussi comme filtres, par exemple **Diffusion** ou **Secteur Usep pour rencontres sportives**.
 
@@ -62,7 +62,7 @@ Cliquez enfin sur **Extraire les données**. Le bouton **Télécharger** permet 
 
 ## Extraire les associations
 
-1. Choisissez la **Saison** et le **Type de sortie** (**Ligue**, **Ufolep** ou **Usep**) : ce sont les deux seuls champs obligatoires.
+1. Choisissez la **Saison** et le **Type de sortie** : ce sont les deux seuls champs obligatoires.
 2. Affinez si besoin avec : **Structure**, **Statut juridique** (par exemple **1100 - Association loi 1901**), **Activité / Dispositif fédéral**, **Type d'affiliation UFOLEP**, et vos champs supplémentaires (**Diffusion**…).
 3. Cliquez sur **Extraire les données**.
 

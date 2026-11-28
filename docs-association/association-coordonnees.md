@@ -3,23 +3,22 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Mon association**, puis sur **Mon Association**.
 
-L'écran **Mon Association** affiche la fiche de votre association : coordonnées, adresse de correspondance, logo, et membres du bureau.
+Le menu **Mon association** permet de modifier les coordonnées de l'association, de gérer ses sections ou ses écoles et de télécharger ses attestations.
 
 ![Menu Mon association](img/mon-association-menu.png)
 
-## Modifier les coordonnées
+## Consulter et modifier la fiche de l'association
 
-1. Cliquez sur le bouton **Modifier**, symbolisé par un crayon, en haut de la fiche.
-2. Modifiez l'**Email**, le **Téléphone** et l'adresse du siège (**Ligne d'adresse 1** à **3**, **Code Postal**, **Ville**).
-3. Si le courrier doit être envoyé ailleurs qu'au siège, décochez **Adresse de correspondance identique** et saisissez l'adresse de correspondance.
-4. Enregistrez.
+L'écran **Mon Association** affiche :
+
+- l'**Email** et le **Téléphone** de l'association ;
+- l'**Adresse du siège** (**Ligne d'adresse 1** à **3**, **Code Postal**, **Ville**) ;
+- l'adresse de correspondance : laissez **Adresse de correspondance identique** activé si le courrier est envoyé au siège, sinon désactivez-le et saisissez l'autre adresse ;
+- les **Membres du bureau** : président, trésorier et correspondant.
+
+Pour modifier les coordonnées ou le logo, cliquez sur le bouton **Modifier**, symbolisé par un crayon, en haut à gauche de la fiche, sur le logo.
 
 ![Fiche de l'association](img/mon-association-fiche.png)
 
-## Changer le logo
-
-Le logo s'affiche en haut à gauche de la fiche. Cliquez sur le crayon **Modifier** pour en charger un nouveau depuis votre ordinateur.
-
-## À savoir
-
-Les membres du bureau (**Président**, **Trésorier**, **Correspondant**) sont affichés sur la fiche mais **ne se modifient pas ici**. Pour les changer, passez par [Modifier mon affiliation](affiliation-modifier.md).
+!!! note "Changer un membre du bureau"
+    Les membres du bureau sont affichés ici mais ne s'y modifient pas. Passez par [Modifier mon affiliation](affiliation-modifier.md).

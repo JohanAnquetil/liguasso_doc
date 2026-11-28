@@ -20,9 +20,9 @@ C'est voulu : seules les coordonnées d'un membre sont modifiables. Pour remplac
 
 Elles sont dans **Lots**, pas dans **Gérer les adhésions**. Si le lot est déjà validé, cochez **Afficher l'historique des lots validés**. → [Suivre et valider les lots](adhesions-lots.md)
 
-## « Je veux voir les adhésions à valider »
+## « Je cherche les adhésions en attente »
 
-Dans **Gérer les adhésions**, filtrez l'**État** sur **en attente adh.**, ou créez un lot pour les valider en masse. → [Rechercher et gérer les adhésions](adhesions-gerer.md)
+Dans **Gérer les adhésions**, filtrez l'**État** sur **en attente adh.** Pour en valider beaucoup d'un coup, créez un lot. → [Rechercher et gérer les adhésions](adhesions-gerer.md)
 
 ## « Ma validation en masse ne prend qu'une partie des adhésions »
 
@@ -32,17 +32,29 @@ Seule la première page de résultats est prise en compte, soit 100 adhésions a
 
 Deux réglages en sont souvent la cause : la **période de validation** ne couvre pas les bonnes dates, ou **Inclure les cartes/licences déjà imprimées** n'est pas coché. → [Imprimer les cartes et les licences](adhesions-impression.md)
 
+## « L'envoi des cartes et licences par mail échoue »
+
+C'est une limitation connue : enregistrez les documents sur votre ordinateur et envoyez-les depuis votre messagerie. → [Limitations connues](limitations.md)
+
 ## « Une association ne peut pas se connecter »
 
 Les anciens identifiants Affiligue ne fonctionnent plus. Transmettez-lui son identifiant Ligu'asso ; elle crée ensuite son mot de passe avec **J'ai oublié mon mot de passe**. → [Donner accès aux associations](utilisateurs-associations.md)
 
+## « Le bouton d'envoi des identifiants par mail ne fonctionne pas »
+
+C'est une limitation connue : envoyez l'identifiant depuis votre propre messagerie. → [Limitations connues](limitations.md)
+
+## « Puis-je me connecter à la place d'une association pour l'aider ? »
+
+Non. Conformément au RGPD, les fédérations ne peuvent plus prendre le contrôle de l'espace d'une association. En cas de difficulté, l'association contacte le support. → [Donner accès aux associations](utilisateurs-associations.md)
+
 ## « Une association n'a pas reçu la campagne de réaffiliation »
 
-La campagne n'est envoyée qu'aux associations qui **n'ont pas renouvelé leur affiliation et ne sont pas en cours d'affiliation**. Vérifiez aussi l'adresse mail de l'association et ses courriers indésirables. → [Lancer la campagne de réaffiliation](reaffiliation-campagne.md)
+La campagne n'est envoyée qu'aux associations qui **n'ont pas renouvelé leur affiliation et ne sont pas en cours d'affiliation**. → [Lancer la campagne de réaffiliation](reaffiliation-campagne.md)
 
 ## « Je ne peux pas facturer une association »
 
-Elle n'a sans doute pas de **compte tiers** dans la comptabilité choisie. Créez-le depuis la fenêtre **Sélectionner l'association**. → [Facturer les associations](facturation.md)
+Elle n'a sans doute pas de **compte tiers** dans la comptabilité choisie. Un message le signale dans la fenêtre **Sélectionner l'association** : cliquez sur **Oui** pour le créer. → [Facturer les associations](facturation.md)
 
 ## « Le transfert comptable est bloqué »
 
@@ -54,7 +66,7 @@ Activez l'option **Compte d'attente pour facturation de juin à décembre** dans
 
 ## « Un produit n'apparaît pas dans mes factures »
 
-Vérifiez que sa **famille de tarif** est **AUTRE - Autres produits**. → [Créer et gérer les produits facturés](parametrage-produits.md)
+Vérifiez que sa **famille de tarif** est **AUTRE - Autres produits**. S'il n'apparaît pas non plus dans la liste des produits, décochez **Mes produits** et **Produits calculés**. → [Créer et gérer les produits facturés](parametrage-produits.md)
 
 ---
 

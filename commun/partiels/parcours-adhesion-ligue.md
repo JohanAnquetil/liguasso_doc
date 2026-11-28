@@ -1,12 +1,10 @@
 ### Étape 1 — Adhésion
 
-Sur la première page :
-
-1. Le nom de l'association est déjà rempli.
-2. En période de double saison, **choisissez la saison d'adhésion**. L'association doit être affiliée pour cette saison.
-3. **Activez** l'option de consentement au recueil des données.
-4. **Choisissez le secteur** : socioculturel pour une adhésion à la Ligue.
-5. Cliquez sur le bouton de l'étape suivante, en bas à droite.
+1. L'**Association** est déjà remplie.
+2. Vérifiez la **Saison Adhésion**. En période de double saison, choisissez la bonne : l'association doit être affiliée pour cette saison.
+3. Activez l'option qui confirme que vous avez recueilli l'accord de l'adhérent (ou de son représentant légal, s'il est mineur) pour enregistrer ses données.
+4. Activez le secteur **Socio-culturelle**.
+5. Cliquez sur **Etape suivante**, en bas à droite.
 
 ![Choix de l'association et de la saison](img/nouvelle-adhesion-choix.png)
 
@@ -15,12 +13,12 @@ Sur la première page :
 
 ### Étape 2 — Informations personnelles
 
-Renseignez l'état civil et les coordonnées de l'adhérent : nom, prénom, date de naissance, adresse, téléphone et adresse mail.
+Choisissez **Madame** ou **Monsieur**, puis saisissez le **Nom**, le **Prénom** et la **Date de naissance**, obligatoires. Ajoutez l'email, le téléphone et l'adresse. Vous pouvez aussi joindre une photo d'identité et indiquer si l'adhérent accepte qu'elle soit transmise à la fédération ou qu'elle figure dans l'annuaire de l'association.
 
 ![Informations personnelles](img/nouvelle-adhesion-infos.png)
 
 !!! tip "Personne déjà connue"
-    Dès que le nom, le prénom et la date de naissance correspondent à une personne déjà enregistrée dans Ligu'asso, une fenêtre propose de **lier l'adhésion au profil existant**. Acceptez : vous évitez un doublon et l'historique de la personne est conservé.
+    Si le nom, le prénom et la date de naissance correspondent à une personne déjà enregistrée, une fenêtre propose de lier l'adhésion à son profil existant.
 
 ### Étape 3 — Activités
 

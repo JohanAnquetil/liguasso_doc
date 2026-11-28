@@ -3,20 +3,18 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Comptabilité**, puis sur **Mon compte**.
 
-L'écran **Mon compte** regroupe toutes les pièces comptables de votre association : factures émises par la fédération et règlements enregistrés. C'est le moyen le plus simple de savoir **si vous êtes à jour de vos paiements**.
+L'écran **Mon compte** regroupe les pièces comptables de l'association : factures, règlements, dates, débits, crédits et lettrage. C'est le moyen le plus simple de vérifier que votre règlement a bien été reçu par votre fédération et que vous êtes à jour de vos paiements.
 
 ![Mon compte](img/comptabilite.png)
 
 ## Lire le tableau
 
-Chaque ligne est une pièce comptable :
+- **Factures** et **Règlements** : les pièces de l'association ;
+- **Date** : la date de la pièce ;
+- **Débit** et **Crédit** : les montants facturés et les montants réglés ;
+- **Lettrage** : le rapprochement d'une facture avec les règlements qui la soldent.
 
-- **Factures** et **Règlements** : le numéro de la pièce ;
-- **Date** ;
-- **Débit** : ce que l'association doit (une facture) ;
-- **Crédit** : ce que l'association a payé (un règlement) ;
-- **Lettrage** : une même lettre relie une facture aux règlements qui l'ont soldée. Une facture sans lettrage n'est pas encore entièrement réglée.
+La ligne **TOTAL** récapitule les montants du compte.
 
-## Un règlement n'apparaît pas ?
-
-Un règlement n'apparaît qu'une fois **enregistré par votre fédération départementale**. Si vous avez payé récemment, il n'est peut-être pas encore saisi. Contactez votre fédération avant de payer une deuxième fois.
+!!! note "Un règlement n'apparaît pas ?"
+    Un règlement n'apparaît qu'une fois saisi par votre fédération départementale. S'il est récent, elle ne l'a peut-être pas encore enregistré : contactez-la avant de vous inquiéter d'un écart.

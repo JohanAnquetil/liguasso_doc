@@ -3,26 +3,20 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Ma fédération**, puis sur **Informations**.
 
-Cet écran contient les informations de votre fédération que voient les associations : coordonnées, responsables, horaires d'ouverture et mentions de bas de facture.
+Cet écran contient les informations propres à votre fédération et à ses comités. Il permet aussi de désigner des responsables et de définir le pied de vos factures.
 
 ![Menu Ma fédération](img/dep-federation-menu.png)
 
-## Choisir la structure
-
-En haut de l'écran, trois boutons permettent de passer d'une structure à l'autre : **Ma Ligue**, **Mon comité Ufolep**, **Mon comité Usep**. Chacune a ses propres informations.
-
 ## Renseigner les informations
 
-1. **Coordonnées** : **Email**, **Téléphone**, adresse (**Ligne d'adresse 1** à **3**, **Code Postal**, **Ville**).
-2. **Responsables** : désignez les personnes de contact avec **Ajouter un responsable Adhésion Individuelle** et **Ajouter un responsable d'information affiliation**.
-3. **Horaires d'ouverture** : pour chaque jour, l'**Heure début matin**, l'**Heure fin matin**, l'**Heure début après-midi** et l'**Heure fin après-midi**.
-4. **Pied de facture** : le texte imprimé en bas des factures, par exemple l'ordre des chèques et les coordonnées bancaires. Il se règle pour chaque structure.
+1. En haut de l'écran, choisissez la structure : **Ma Ligue**, **Mon comité Ufolep** ou **Mon comité Usep**. Chacune a ses propres informations.
+2. Complétez les coordonnées : **Email**, **Téléphone** et adresse (**Ligne d'adresse 1** à **3**, **Code Postal**, **Ville**).
+3. Indiquez les horaires d'ouverture : **Heure début matin**, **Heure fin matin**, **Heure début après-midi** et **Heure fin après-midi**.
+4. Désignez si besoin les responsables avec **Ajouter un responsable Adhésion Individuelle** et **Ajouter un responsable d'information affiliation**.
+5. Saisissez le **Pied de facture**, le texte imprimé en bas de vos factures. Il se règle pour chaque structure.
+6. Cliquez sur **Enregistrer les modifications**.
 
 ![Informations de la fédération](img/dep-federation-infos.png)
 
-!!! warning "Enregistrez avant de quitter"
-    Cliquez sur **Enregistrer les modifications** avant de quitter la page, sinon vos changements sont perdus. **Annuler les modifications** revient aux informations enregistrées.
-
-## À savoir
-
-Ces informations s'affichent dans le profil des associations pour qu'elles puissent contacter la fédération.
+!!! warning "Enregistrez avant de quitter la page"
+    Sans **Enregistrer les modifications**, vos changements sont perdus. **Annuler les modifications** revient aux dernières informations enregistrées.

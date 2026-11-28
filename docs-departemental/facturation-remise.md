@@ -28,4 +28,4 @@ Une **remise en banque** regroupe des règlements de même type (par exemple des
 
 ## Les types de règlement
 
-La liste **Type de règlement** propose notamment : **Règlement en espèces**, **Règlement par chèque bancaire**, **Règlement par chèque vacances**, **Règlement par coupon sport ancv**, **Règlement par carte bancaire**, **Règlement par virement Banque**, **Règlement par prélèvement**, **Règlement par PASS SPORT**, **Règlement CCP**, **Règlement par mandat-CCP**, **Règlement par mandat-Espèce**, ainsi que des **opérations diverses** : **OD de régul. comptable** et **OD Perte sur créance irrecouvrable**.
+La liste **Type de règlement** propose notamment : **Règlement en espèces**, **Règlement par chèque bancaire**, **Règlement par chèque vacances**, **Règlement par coupon sport ancv**, **Règlement par carte bancaire**, **Règlement par virement Banque**, **Règlement par prélèvement**, **Règlement par PASS SPORT**, **Règlement CCP**, **Règlement par mandat-CCP**, **Règlement par mandat-Espèce**, **Remboursement** et **Subvention**, ainsi que des **opérations diverses** : **OD de régul. comptable** et **OD Perte sur créance irrecouvrable**.
