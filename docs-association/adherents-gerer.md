@@ -27,8 +27,12 @@ Les icônes de la colonne **Actions** permettent de visualiser l'adhésion, de l
 
 ## Les états d'une adhésion
 
-Le filtre **État** propose : **à réadhérer**, **en attente adh.**, **dossier à traiter**, **en cours**, **validée**, **refusée**, **rejetée**, **dévalidée** et **suspendue**. Les plus fréquents :
+Le filtre **État** propose : **à réadhérer**, **en attente adh.**, **dossier à traiter**, **en cours**, **validée**, **refusée**, **rejetée**, **dévalidée** et **suspendue**. Les principaux :
 
 - **à réadhérer** : la personne était adhérente la saison précédente et n'a pas encore renouvelé ;
+- **en attente adh.** : l'adhésion attend la validation de l'adhérent lui-même ;
+- **en attente asso.** : l'adhésion attend la validation de l'association ;
 - **dossier à traiter** : l'adhésion a été transmise à la fédération, qui doit la traiter ;
 - **validée** : la fédération a validé l'adhésion, avec sa date de validation.
+
+Les adhésions importées par fichier n'apparaissent ici qu'une fois validées par la fédération. Avant, elles se suivent dans [Lots](adherents-lots.md).

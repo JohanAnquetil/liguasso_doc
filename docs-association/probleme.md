@@ -32,7 +32,7 @@ Les membres du bureau ne se modifient pas dans **Mon Association**, mais avec **
 
 ## « Je ne retrouve pas les adhésions que j'ai importées »
 
-Les adhésions issues d'un import ne se rangent pas dans **Gérer les adhésions**, mais dans **Lots**. → [Lots et participants TIPO](adherents-lots.md)
+Tant que la fédération ne les a pas validées, les adhésions importées se trouvent dans **Lots**, pas dans **Gérer les adhésions**. Une fois validées, elles apparaissent dans **Gérer les adhésions** à l'état **validée**. → [Lots et participants TIPO](adherents-lots.md)
 
 ## « Mon fichier d'import est refusé »
 

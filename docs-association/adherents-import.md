@@ -62,4 +62,4 @@ L'import crée ou renouvelle de nombreuses adhésions en une seule fois, à part
 
 ## Retrouver ses imports
 
-Chaque fichier importé forme un **lot**. L'historique des lots, avec le nombre d'adhésions validées et refusées, se consulte dans [Lots](adherents-lots.md).
+Chaque fichier importé forme un **lot**, que vous suivez dans [Lots](adherents-lots.md), avec le nombre d'adhésions validées et refusées. Tant que la fédération ne les a pas validées, les adhésions importées n'apparaissent pas dans **Gérer les adhésions**. Une fois validées, elles y figurent à l'état **validée**.

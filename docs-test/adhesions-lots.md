@@ -3,7 +3,7 @@
 !!! chemin "Accès"
     Dans le menu, cliquez sur **Adhésion**, puis sur **Lots**.
 
-Un **lot** est un ensemble d'adhérents importés depuis un fichier Excel ou CSV (`.xls`, `.xlsx` ou `.csv`). Les adhésions issues d'un import ne se rangent pas dans **Gérer les adhésions**, mais ici. Vous pouvez aussi créer un lot vous-même pour [valider des adhésions en masse](adhesions-valider.md).
+Un **lot** est un ensemble d'adhérents importés depuis un fichier Excel ou CSV (`.xls`, `.xlsx` ou `.csv`). Tant qu'elles ne sont pas validées, les adhésions issues d'un import ne se trouvent pas dans **Gérer les adhésions**, mais ici. Vous pouvez aussi créer un lot vous-même pour [valider des adhésions en masse](adhesions-valider.md).
 
 ![Liste des lots](img/dep-lots.png)
 
@@ -45,6 +45,6 @@ Les adhésions validées sont signalées comme telles dans le lot, qui conserve 
 
 ![Lot validé](img/dep-lot-valide.png)
 
-Elles sont ensuite visibles dans **Gérer les adhésions**, en recherchant l'association concernée.
+Une fois validées, elles apparaissent dans **Gérer les adhésions** à l'état **validée** : recherchez l'association concernée.
 
 ![Retrouver les adhésions](img/dep-lot-retrouver.png)

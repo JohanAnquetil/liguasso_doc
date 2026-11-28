@@ -6,7 +6,9 @@
 
 ## Suivre ses lots
 
-L'écran **Lots** conserve l'historique des fichiers d'adhésions transmis à la fédération. Pour chaque lot, le tableau indique :
+L'écran **Lots** conserve l'historique des fichiers d'adhésions transmis à la fédération. C'est là que l'on suit les adhésions importées tant qu'elles ne sont pas validées : elles n'apparaissent dans **Gérer les adhésions** qu'une fois validées par la fédération.
+
+Pour chaque lot, le tableau indique :
 
 - son numéro (**ID**) et son **Libellé** ;
 - le nombre d'adhésions du lot (**Nb adhes.**), dont les validées (**Nb adhes. validées**) et les refusées (**Nb adhes. refusées**) ;

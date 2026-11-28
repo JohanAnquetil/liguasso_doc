@@ -24,14 +24,22 @@ Les icônes de la colonne **Actions** permettent de visualiser l'adhésion, de l
 ## Retrouver les adhésions en attente
 
 1. Dans **Recherche d'adhésions**, choisissez la **Saison** et, si besoin, l'**Association**.
-2. Dans **État**, sélectionnez **en attente adh.**
+2. Dans **État**, sélectionnez l'état recherché, par exemple **en attente adh.**
 3. Cliquez sur **Rechercher**.
 
 ![Recherche des adhésions en attente](img/dep-attente-recherche.png)
 
-Le filtre **État** propose aussi **à réadhérer**, **en attente asso.**, **dossier à traiter**, **validée**, **refusée**, **rejetée**, **dévalidée** et **suspendue**.
+## Les états d'une adhésion
+
+Le filtre **État** propose : **à réadhérer**, **en attente adh.**, **en attente asso.**, **dossier à traiter**, **validée**, **refusée**, **rejetée**, **dévalidée** et **suspendue**. Les principaux :
+
+- **à réadhérer** : la personne était adhérente la saison précédente et n'a pas encore renouvelé ;
+- **en attente adh.** : l'adhésion attend la validation de l'adhérent lui-même ;
+- **en attente asso.** : l'adhésion attend la validation de l'association ;
+- **dossier à traiter** : l'adhésion a été transmise par l'association : c'est à vous de la traiter ;
+- **validée** : l'adhésion est validée, avec sa date de validation.
 
 Pour valider de nombreuses adhésions d'un coup, utilisez la [validation en masse](adhesions-valider.md).
 
-!!! tip "Adhésion introuvable ?"
-    Les adhésions issues d'un import ne se rangent pas dans **Gérer les adhésions**, mais dans [Lots](adhesions-lots.md).
+!!! tip "Adhésion importée introuvable ?"
+    Tant qu'elles ne sont pas validées, les adhésions issues d'un import se trouvent dans [Lots](adhesions-lots.md), pas dans **Gérer les adhésions**. Une fois validées, elles apparaissent ici à l'état **validée**.

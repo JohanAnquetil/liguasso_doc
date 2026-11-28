@@ -62,4 +62,4 @@ L'import crée ou renouvelle en une seule fois de nombreuses adhésions d'une as
 
 ## Retrouver les imports
 
-Chaque fichier importé forme un lot. L'historique des fichiers importés est dans [Lots](adhesions-lots.md).
+Chaque fichier importé forme un lot. Les adhésions importées se valident et se suivent dans [Lots](adhesions-lots.md) : elles n'apparaissent dans **Gérer les adhésions** qu'une fois validées.

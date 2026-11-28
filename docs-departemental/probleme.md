@@ -18,11 +18,11 @@ C'est voulu : seules les coordonnées d'un membre sont modifiables. Pour remplac
 
 ## « Je ne retrouve pas des adhésions importées »
 
-Elles sont dans **Lots**, pas dans **Gérer les adhésions**. Si le lot est déjà validé, cochez **Afficher l'historique des lots validés**. → [Suivre et valider les lots](adhesions-lots.md)
+Tant qu'elles ne sont pas validées, elles sont dans **Lots**, pas dans **Gérer les adhésions**. Une fois validées, elles apparaissent dans **Gérer les adhésions** à l'état **validée**. Pour retrouver un lot déjà validé, cochez **Afficher l'historique des lots validés**. → [Suivre et valider les lots](adhesions-lots.md)
 
 ## « Je cherche les adhésions en attente »
 
-Dans **Gérer les adhésions**, filtrez l'**État** sur **en attente adh.** Pour en valider beaucoup d'un coup, créez un lot. → [Rechercher et gérer les adhésions](adhesions-gerer.md)
+Dans **Gérer les adhésions**, filtrez l'**État** : **en attente adh.** (validation attendue de l'adhérent), **en attente asso.** (validation attendue de l'association) ou **dossier à traiter** (transmise par l'association, à traiter par la fédération). Pour en valider beaucoup d'un coup, créez un lot. → [Rechercher et gérer les adhésions](adhesions-gerer.md)
 
 ## « Ma validation en masse ne prend qu'une partie des adhésions »
 
