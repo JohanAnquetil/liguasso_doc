@@ -4,6 +4,7 @@
 INHERIT: ./mkdocs.association.yml
 extra_javascript:
   - javascripts/noyau.js            # règles communes aux scripts (en premier)
+  - javascripts/menu-mobile.js      # menu mobile ouvert sur toutes les rubriques
   - javascripts/impression.js
   - javascripts/commentaires-local.js   # API des commentaires sur le port 8003
   - javascripts/commentaires.js
