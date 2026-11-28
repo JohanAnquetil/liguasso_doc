@@ -9,3 +9,14 @@ site_dir: site/test
 # Bandeau « Site de test » (overrides-test/main.html)
 theme:
   custom_dir: overrides-test
+
+# Contributions actives ici seulement (désactivées sur les guides en ligne, voir mkdocs.base.yml).
+# La liste remplace celle héritée : la garder complète.
+extra_javascript:
+  - javascripts/noyau.js
+  - javascripts/menu-mobile.js
+  - javascripts/impression.js
+  - javascripts/commentaires.js
+  - javascripts/editeur-fiche.js
+  - javascripts/propositions.js
+  - javascripts/videos.js
