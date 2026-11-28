@@ -2,7 +2,8 @@
 //
 // La fiche (Markdown MkDocs) est découpée en blocs :
 // - modifiables : titres, paragraphes, listes, encadrés (Attention, Astuce…), onglets ;
-// - verrouillés : encadré « Accès », vidéos, captures, blocs communs (--8<--), HTML, tableaux…
+// - vidéos : lien YouTube, titre, durée, résumé (ajout par « + Ajouter → Tuto vidéo ») ;
+// - verrouillés : encadré « Accès », captures, blocs communs (--8<--), HTML, tableaux…
 // Un bloc qui n'a pas été touché est réécrit mot pour mot : la proposition ne contient que
 // les vrais changements. Un « mode avancé » donne accès au texte brut.
 //
@@ -20,7 +21,8 @@
   var TITRE = /^(#{1,6})\s+(.*)$/;
   var IMAGE = /^!\[([^\]]*)\]\(([^)\s]+)[^)]*\)(\{[^}]*\})?\s*$/;
   var PUCE = /^([-*+]|\d+[.)])\s+(.*)$/;
-  var VERROUILLES = { chemin: "Encadré « Accès » (chemin dans le menu)", video: "Tuto vidéo" };
+  var VERROUILLES = { chemin: "Encadré « Accès » (chemin dans le menu)" };
+  var YOUTUBE = /(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/;   // même règle que hooks/videos.py
   var TYPES_ENCADRE = { warning: "Attention", tip: "Astuce", note: "Remarque", example: "Exemple",
     info: "Info", danger: "Attention", question: "Question", success: "Réussite" };
 
@@ -90,6 +92,12 @@
       if (VERROUILLES[m[2]]) {
         return { type: "verrou", libelle: VERROUILLES[m[2]], apercu: desindenter(lignes.slice(i + 1, fin)).join(" ").replace(/\*\*/g, "").replace(/\s+/g, " ").trim() || m[3],
                  brut: brut(lignes, i, fin), _fin: fin };
+      }
+      if (m[2] === "video") {   // tuto vidéo : lien · durée, puis le résumé
+        var lv = desindenter(lignes.slice(i + 1, fin)).filter(function (x) { return !vide(x); });
+        var tete = (lv[0] || "").split("·");
+        return { type: "video", titre: m[3] || "", url: tete[0].trim(), duree: tete.slice(1).join("·").trim(),
+                 resume: lv.slice(1).map(function (x) { return x.trim(); }).join(" "), brut: brut(lignes, i, fin), _fin: fin };
       }
       return { type: "encadre", marque: m[1], genre: m[2], titre: m[3] === undefined ? null : m[3],
                enfants: lire(desindenter(corps.split("\n")).join("\n")), brut: brut(lignes, i, fin), _fin: fin };
@@ -199,6 +207,12 @@
       case "encadre":
         return b.marque + " " + b.genre + (b.titre !== null && b.titre !== undefined ? ' "' + b.titre.replace(/"/g, "'") + '"' : "") +
           "\n" + indenter(ecrireEnfants(b.enfants));
+      case "video": {
+        var id = identifiantYoutube(b.url);
+        var lien = id ? "https://www.youtube-nocookie.com/embed/" + id : b.url.trim();
+        return '!!! video "' + b.titre.trim().replace(/"/g, "'") + '"\n    ' + lien + (b.duree.trim() ? " · " + b.duree.trim() : "") +
+          (b.resume.trim() ? "\n    " + b.resume.trim().replace(/\s+/g, " ") : "");
+      }
       case "onglets":
         return b.onglets.map(function (o, k) {
           return (k ? "\n" : "") + o.ecart.map(function (e) { return e + "\n"; }).join("") + o.entete + "\n" +
@@ -214,12 +228,40 @@
     }
   }
 
+  // ---------- Vidéos ----------
+
+  // Identifiant d'une vidéo YouTube, quel que soit le lien collé (watch?v=, youtu.be, embed, shorts)
+  function identifiantYoutube(url) {
+    var m = YOUTUBE.exec((url || "").trim());
+    return m ? m[1] : null;
+  }
+
+  function erreurVideo(b) {
+    if (!b.url.trim()) return "Collez le lien YouTube de la vidéo.";
+    if (!identifiantYoutube(b.url)) return "Ce lien n'est pas une vidéo YouTube.";
+    if (!b.titre.trim()) return "Donnez un titre à la vidéo.";
+    return null;
+  }
+
+  // Première erreur à corriger avant l'envoi (vidéos incomplètes…), ou null
+  function verifier(conteneur) {
+    for (var k = 0; k < conteneur.blocs.length; k++) {
+      var b = conteneur.blocs[k], e = null;
+      if (b.type === "video" && b.modifie) e = erreurVideo(b);
+      else if (b.enfants) e = verifier(b.enfants);
+      else if (b.onglets) b.onglets.some(function (o) { return (e = verifier(o.enfants)); });
+      if (e) return e;
+    }
+    return null;
+  }
+
   // ---------- Construction de nouveaux blocs ----------
 
   function nouveauBloc(genre) {
     var b;
     if (genre === "paragraphe") b = { type: "paragraphe", texte: "" };
     else if (genre === "titre") b = { type: "titre", niveau: 2, texte: "" };
+    else if (genre === "video") b = { type: "video", titre: "", url: "", duree: "", resume: "" };
     else if (genre === "puces" || genre === "numeros") {
       b = { type: "liste", numerotee: genre === "numeros", elements: [{ ecart: [], marque: genre === "numeros" ? "1." : "-", texte: "", enfants: null }] };
     } else {   // encadré : warning, tip, note
@@ -386,8 +428,10 @@
       b.type = "button";
       var menu = el("div", "editeur-menu");
       menu.hidden = true;
-      [["paragraphe", "Paragraphe"], ["titre", "Sous-titre"], ["puces", "Liste à puces"], ["numeros", "Liste numérotée"],
-       ["warning", "Encadré « Attention »"], ["tip", "Encadré « Astuce »"], ["note", "Encadré « Remarque »"]].forEach(function (c) {
+      var choix = [["paragraphe", "Paragraphe"], ["titre", "Sous-titre"], ["puces", "Liste à puces"], ["numeros", "Liste numérotée"],
+       ["warning", "Encadré « Attention »"], ["tip", "Encadré « Astuce »"], ["note", "Encadré « Remarque »"]];
+      if (!chemin.length) choix.push(["video", "Tuto vidéo (YouTube)"]);   // pas dans un encadré : le guide ne l'y reconnaît pas
+      choix.forEach(function (c) {
         var o = el("button", "editeur-choix", c[1]); o.type = "button";
         o.addEventListener("click", function () {
           var nouveau = nouveauBloc(c[0]);
@@ -431,7 +475,20 @@
         case "titre": {
           var t = editable("editeur-titre editeur-titre--" + b.niveau, b.texte, false, function (v) { b.texte = v; toucher(ici); });
           t.setAttribute("data-vide", b.niveau === 1 ? "Titre de la fiche" : "Sous-titre");
-          return cadre(b, conteneurModele, k, chemin, t, b.niveau > 1);
+          if (b.niveau === 1) return cadre(b, conteneurModele, k, chemin, t, false);
+          var ligne = el("div", "editeur-titre-ligne");
+          var niveau = el("select", "editeur-titre-niveau");
+          niveau.title = "Niveau du titre";
+          [[2, "Section"], [3, "Sous-section"], [4, "Détail"]].forEach(function (n) {
+            if (n[0] > 3 && b.niveau < 4) return;
+            var o = el("option", "", n[1]); o.value = n[0]; niveau.append(o);
+          });
+          niveau.value = String(Math.min(b.niveau, 4));
+          niveau.addEventListener("change", function () {
+            b.niveau = +niveau.value; t.className = t.className.replace(/editeur-titre--\d/, "editeur-titre--" + b.niveau); toucher(ici);
+          });
+          ligne.append(niveau, t);
+          return cadre(b, conteneurModele, k, chemin, ligne, true);
         }
         case "paragraphe": {
           var p = editable("editeur-paragraphe", b.texte, true, function (v) { b.texte = v; toucher(ici); }, function (n) {
@@ -464,6 +521,30 @@
           rendreListe(corps, b.enfants, ici);
           boite.append(entete, corps);
           return cadre(b, conteneurModele, k, chemin, boite, true);
+        }
+        case "video": {
+          var carte = el("div", "editeur-video");
+          carte.append(el("div", "editeur-video-entete", "\u25b6 Tuto vidéo"));
+          var etat = el("div", "editeur-video-etat");
+          function champVideo(cle, classe, indication, etiquette) {
+            var c = el("input", "editeur-video-champ " + classe);
+            c.value = b[cle]; c.placeholder = indication; c.setAttribute("aria-label", etiquette);
+            c.addEventListener("input", function () { b[cle] = c.value; toucher(ici); majEtat(); });
+            return c;
+          }
+          function majEtat() {
+            var id = identifiantYoutube(b.url);
+            etat.textContent = !b.url.trim() ? "" : id ? "\u2713 Vidéo YouTube reconnue" : "Ce lien n'est pas une vidéo YouTube.";
+            etat.className = "editeur-video-etat" + (b.url.trim() ? (id ? " editeur-video-etat--ok" : " editeur-video-etat--erreur") : "");
+          }
+          var ligneV = el("div", "editeur-video-ligne");
+          ligneV.append(champVideo("titre", "editeur-video-titre", "Titre de la vidéo", "Titre de la vidéo"),
+                        champVideo("duree", "editeur-video-duree", "Durée (ex. 7 min)", "Durée"));
+          carte.append(champVideo("url", "editeur-video-lien", "Lien YouTube (barre d'adresse ou bouton « Partager »)", "Lien YouTube"),
+                       etat, ligneV,
+                       champVideo("resume", "editeur-video-resume", "Ce qu'on apprend dans la vidéo (facultatif)", "Résumé"));
+          majEtat();
+          return cadre(b, conteneurModele, k, chemin, carte, true);
         }
         case "onglets": {
           var groupe = el("div", "editeur-onglets");
@@ -545,11 +626,13 @@
 
     return {
       markdown: markdownActuel,
+      erreur: function () { return avance ? null : verifier(modele); },   // à corriger avant l'envoi
       focus: function () { var f = conteneur.querySelector("[contenteditable]"); if (f) f.focus(); },
     };
   }
 
-  var api = { lire: lire, ecrire: ecrire, versHtml: versHtml, versMarkdown: versMarkdown, creer: creer, nouveauBloc: nouveauBloc };
+  var api = { lire: lire, ecrire: ecrire, versHtml: versHtml, versMarkdown: versMarkdown, creer: creer, nouveauBloc: nouveauBloc,
+    identifiantYoutube: identifiantYoutube, verifier: verifier };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else racine.LiguassoEditeur = api;
 })(typeof window !== "undefined" ? window : globalThis);

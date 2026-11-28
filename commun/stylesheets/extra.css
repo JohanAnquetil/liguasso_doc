@@ -448,6 +448,25 @@ article.md-typeset:has(.accueil-hero) > .bouton-pdf { display: none; }
 }
 .editeur-encadre-titre { flex: 1; font-weight: 600; }
 
+.editeur-titre-ligne { display: flex; gap: .4rem; align-items: center; }
+.editeur-titre-ligne .editeur-titre { flex: 1; }
+.editeur-titre-niveau, .editeur-video-champ {
+  font: inherit; font-size: .72rem; padding: .25em .45em; border-radius: 4px;
+  border: 1px solid var(--md-default-fg-color--lightest); background: var(--md-default-bg-color); color: inherit;
+}
+.editeur-titre-niveau { font-size: .66rem; color: var(--md-default-fg-color--light); }
+
+.editeur-video { display: grid; gap: .35rem; padding: .45rem .6rem; border-radius: 8px; border-left: 4px solid var(--md-primary-fg-color);
+  background: color-mix(in srgb, var(--md-primary-fg-color) 5%, transparent); }
+.editeur-video-entete { font-size: .7rem; font-weight: 700; color: var(--md-primary-fg-color); }
+.editeur-video-ligne { display: flex; gap: .4rem; flex-wrap: wrap; }
+.editeur-video-titre { flex: 3 1 12rem; font-weight: 600; }
+.editeur-video-duree { flex: 1 1 6rem; }
+.editeur-video-etat { font-size: .66rem; min-height: 0; }
+.editeur-video-etat:empty { display: none; }
+.editeur-video-etat--ok { color: #2e7d32; }
+.editeur-video-etat--erreur { color: #c62828; }
+
 .editeur-onglets { display: grid; gap: .4rem; }
 .editeur-onglet { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px; }
 .editeur-onglet-nom { font-size: .7rem; font-weight: 700; padding: .25rem .6rem; color: var(--md-primary-fg-color); border-bottom: 1px solid var(--md-default-fg-color--lightest); }

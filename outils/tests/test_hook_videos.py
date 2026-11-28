@@ -17,7 +17,8 @@ def page(url):
 
 @pytest.mark.parametrize("adresse", [
     "https://www.youtube-nocookie.com/embed/lMVnP_gSw5U", "https://youtu.be/lMVnP_gSw5U",
-    "https://www.youtube.com/watch?v=lMVnP_gSw5U&t=3", "https://www.youtube.com/embed/lMVnP_gSw5U?rel=0"])
+    "https://www.youtube.com/watch?v=lMVnP_gSw5U&t=3", "https://www.youtube.com/embed/lMVnP_gSw5U?rel=0",
+    "https://www.youtube.com/shorts/lMVnP_gSw5U"])
 def test_identifiant_reconnu_dans_tous_les_formats(videos, adresse):
     assert videos._lire("T", f"    {adresse}\n")["id"] == "lMVnP_gSw5U"
 
