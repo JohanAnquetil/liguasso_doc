@@ -8,7 +8,7 @@ const path = require('node:path');
 const E = require('../../commun/javascripts/editeur-fiche.js');
 
 const RACINE = path.resolve(__dirname, '..', '..');
-const DOSSIERS = ['docs-association', 'docs-departemental', 'docs-test', 'commun/partiels', 'brouillons'];
+const DOSSIERS = ['docs-association', 'docs-departemental', 'commun/partiels', 'brouillons'];
 const fiches = DOSSIERS.flatMap((d) => fs.existsSync(path.join(RACINE, d))
   ? fs.readdirSync(path.join(RACINE, d)).filter((f) => f.endsWith('.md')).map((f) => path.join(d, f)) : []);
 
@@ -29,7 +29,7 @@ const tousLesBlocs = (conteneur, acc = []) => {
 };
 
 test('le dépôt contient bien des fiches à tester', () => {
-  assert.ok(fiches.length > 60, `${fiches.length} fiches seulement`);
+  assert.ok(fiches.length > 50, `${fiches.length} fiches seulement`);
 });
 
 for (const f of fiches) {

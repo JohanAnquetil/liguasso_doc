@@ -7,7 +7,7 @@ from liguasso_contrib.domaine.erreurs import Invalide
 from liguasso_contrib.domaine.menu import ajouter_au_menu, lire_menu
 
 RACINE = Path(__file__).resolve().parents[3]
-MENUS = ["mkdocs.association.yml", "mkdocs.departemental.yml", "mkdocs.test.yml"]
+MENUS = ["mkdocs.association.yml", "mkdocs.departemental.yml"]
 
 YML = """INHERIT: ./mkdocs.base.yml
 site_name: Essai

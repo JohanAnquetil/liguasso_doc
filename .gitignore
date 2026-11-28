@@ -5,9 +5,6 @@ docs-association/stylesheets/
 docs-departemental/img/
 docs-departemental/javascripts/
 docs-departemental/stylesheets/
-docs-test/img/
-docs-test/javascripts/
-docs-test/stylesheets/
 .DS_Store
 
 # Réglages propres au serveur

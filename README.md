@@ -200,25 +200,19 @@ Aperçu en local, avec rechargement automatique :
 → http://localhost:8002
 
 
-`docs-test/` est une copie du guide départemental, publiée sur
-https://guide-liguasso.laligue.org/test/ pour essayer des modifications
-(mise en page, nouvelles pages…) sans toucher aux vrais guides.
+Le bac à sable, publié sur https://guide-liguasso.laligue.org/test/, affiche **les fichiers du
+guide départemental** (`docs-departemental/`, même menu), avec un bandeau « Site de test ».
+Il n'y a pas de copie : modifier une fiche modifie le vrai guide.
 
-- Configuration : `mkdocs.test.yml` (même navigation que le départemental au départ).
-- Construit sans `--strict` : un avertissement n'empêche pas la publication,
-  et un échec du bac à sable ne bloque jamais les deux vrais guides.
+- Il sert à essayer les commentaires et les propositions de modification : ses commentaires
+  sont séparés de ceux du vrai guide. Une proposition acceptée depuis `/test` modifie le vrai
+  guide départemental.
+- Configuration : `mkdocs.test.yml` (hérite de `mkdocs.departemental.yml`) ; bandeau :
+  `overrides-test/`.
+- Construit sans `--strict` : un échec du bac à sable ne bloque jamais les deux vrais guides.
 - Non indexé par les moteurs de recherche, mais accessible à qui connaît l'adresse.
-- Styles à essayer uniquement sur `/test` : `docs-test/test.css`.
-  Mise en page (en-tête, pied de page…) : `overrides-test/`.
-- Une fois une modification validée, la reporter à la main dans `docs-departemental/`
-  (et les styles dans `commun/stylesheets/extra.css`). Pour voir les écarts :
-
-      diff -r -x img -x stylesheets -x test.css docs-departemental docs-test
-
-- Repartir de zéro (pages, menu et `test.css` remis comme le départemental,
-  le bandeau est conservé) :
-
-      ./reset-test.sh
+- Pour essayer une modification de fiche ou de mise en page sans toucher au guide en ligne,
+  travaillez sur une branche Git.
 
 **Attention** : `mkdocs.base.yml`, `commun/stylesheets/`, `commun/img/` et
 `commun/partiels/` sont partagés. Les modifier change aussi les vrais guides.

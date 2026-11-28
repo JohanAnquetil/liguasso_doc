@@ -76,7 +76,7 @@ class Regles:
     max_connexions_admin: tuple = (5, 900)
     taille_max_fiche: int = 100_000
     dossiers: dict = field(default_factory=lambda: {
-        "association": "docs-association", "departemental": "docs-departemental", "test": "docs-test"})
+        "association": "docs-association", "departemental": "docs-departemental", "test": "docs-departemental"})   # le bac à sable affiche le guide départemental
     # Guide -> fichier de configuration qui contient son menu
     menus: dict = field(default_factory=lambda: {
-        "association": "mkdocs.association.yml", "departemental": "mkdocs.departemental.yml", "test": "mkdocs.test.yml"})
+        "association": "mkdocs.association.yml", "departemental": "mkdocs.departemental.yml", "test": "mkdocs.departemental.yml"})
