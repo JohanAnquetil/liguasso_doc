@@ -12,3 +12,7 @@ extra_javascript:
   - javascripts/editeur-fiche.js
   - javascripts/propositions.js
   - javascripts/videos.js
+
+# En rédaction locale, les contributions sont toujours visibles (interrupteur, voir mkdocs.base.yml)
+extra:
+  contributions: true

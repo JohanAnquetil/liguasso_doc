@@ -68,19 +68,20 @@ extra_css:
 # Tutos vidéo : bloc « !!! video » dans les fiches -> carte, vignettes, page Tutos vidéo (hooks/videos.py)
 hooks:
   - hooks/videos.py
+  - hooks/contributions.py        # interrupteur extra.contributions
 
 extra_javascript:
   - javascripts/noyau.js            # règles communes aux scripts (en premier)
   - javascripts/menu-mobile.js      # menu mobile ouvert sur toutes les rubriques
   - javascripts/impression.js
   - javascripts/videos.js
-# Contributions (commentaires, « Modifier », « Proposer une nouvelle fiche ») : désactivées pour
-# l'instant sur les deux guides en ligne. Elles restent actives sur le bac à sable /test
-# (mkdocs.test.yml) et en rédaction locale (mkdocs.*.local.yml). Pour les réactiver en ligne,
-# remettre ici : commentaires.js, editeur-fiche.js, propositions.js (avant videos.js).
 
 extra:
   generator: false
+  # Contributions : commentaires, bouton « Modifier », « Proposer une nouvelle fiche ».
+  # true = visibles sur les deux guides en ligne ; false = masquées (rien n'est supprimé).
+  # Le bac à sable /test a son propre réglage dans mkdocs.test.yml.
+  contributions: false
   social:
     - icon: material/email
       link: mailto:support.liguasso@laligue.org

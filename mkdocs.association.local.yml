@@ -12,3 +12,7 @@ extra_javascript:
   - javascripts/propositions.js
   - javascripts/videos.js
   - http://localhost:8080/widget.js
+
+# En rédaction locale, les contributions sont toujours visibles (interrupteur, voir mkdocs.base.yml)
+extra:
+  contributions: true
