@@ -106,3 +106,89 @@ test('texte enrichi : Markdown vers HTML', () => {
   assert.equal(E.versHtml('astérisque **\\***'), 'astérisque <strong>&#42;</strong>');
   assert.equal(E.versHtml('<script>'), '&lt;script&gt;');
 });
+
+// ---------- Tuto vidéo ----------
+
+test('une vidéo existante devient un bloc vidéo, relu et réécrit à l\'identique', () => {
+  const md = '# T\n\n!!! video "Se connecter"\n    https://youtu.be/lMVnP_gSw5U · 3 min\n    Première\n    connexion.\n\nFin.\n';
+  const m = E.lire(md);
+  const v = m.blocs.find((b) => b.type === 'video');
+  assert.deepEqual([v.titre, v.url, v.duree, v.resume], ['Se connecter', 'https://youtu.be/lMVnP_gSw5U', '3 min', 'Première connexion.']);
+  assert.equal(E.ecrire(m), md);
+});
+
+test('le lien collé, quel que soit son format, devient le lien sans cookie', () => {
+  for (const lien of ['https://www.youtube.com/watch?v=lMVnP_gSw5U&t=42', 'https://youtu.be/lMVnP_gSw5U?si=x',
+    'https://www.youtube.com/shorts/lMVnP_gSw5U', ' https://www.youtube-nocookie.com/embed/lMVnP_gSw5U ']) {
+    assert.equal(E.identifiantYoutube(lien), 'lMVnP_gSw5U', lien);
+  }
+  assert.equal(E.identifiantYoutube('https://vimeo.com/123456'), null);
+  const m = E.lire('# T\n');
+  const v = Object.assign(E.nouveauBloc('video'), { titre: 'Mon "tuto"', url: 'https://youtu.be/lMVnP_gSw5U', duree: '', resume: '  À  voir. ' });
+  m.blocs.push(v);
+  assert.equal(E.ecrire(m), '# T\n\n!!! video "Mon \'tuto\'"\n    https://www.youtube-nocookie.com/embed/lMVnP_gSw5U\n    À voir.\n');
+});
+
+test('une vidéo incomplète bloque l\'envoi avec un message clair', () => {
+  const m = E.lire('# T\n');
+  const v = E.nouveauBloc('video');
+  m.blocs.push(v);
+  assert.equal(E.verifier(m), 'Collez le lien YouTube de la vidéo.');
+  v.url = 'https://vimeo.com/1';
+  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube.");
+  v.url = 'https://youtu.be/lMVnP_gSw5U';
+  assert.equal(E.verifier(m), 'Donnez un titre à la vidéo.');
+  v.titre = 'Titre';
+  assert.equal(E.verifier(m), null);
+});
+
+test('les vidéos des vraies fiches sont toutes valides et intactes', () => {
+  for (const f of ['docs-departemental/adhesions-import.md', 'docs-departemental/utilisateurs-associations.md', 'docs-association/connexion.md']) {
+    const m = E.lire(fs.readFileSync(path.join(RACINE, f), 'utf8'));
+    const v = m.blocs.filter((b) => b.type === 'video');
+    assert.equal(v.length, 1, f);
+    v[0].modifie = true;
+    assert.equal(E.verifier(m), null, f);
+  }
+});
+
+test('changer le niveau d\'un titre', () => {
+  const m = E.lire('# T\n\n## Section\n');
+  Object.assign(m.blocs[1], { niveau: 3, modifie: true });
+  assert.equal(E.ecrire(m), '# T\n\n### Section\n');
+});
+
+test('vidéo sans durée ni résumé : relue et réécrite proprement', () => {
+  const md = '# T\n\n!!! video "Court"\n    https://youtu.be/lMVnP_gSw5U\n';
+  const m = E.lire(md);
+  const v = m.blocs[1];
+  assert.deepEqual([v.type, v.duree, v.resume], ['video', '', '']);
+  assert.equal(E.ecrire(m), md);
+  v.modifie = true;
+  assert.equal(E.ecrire(m), '# T\n\n!!! video "Court"\n    https://www.youtube-nocookie.com/embed/lMVnP_gSw5U\n');
+});
+
+test('nouvelle vidéo : bloc vide, à compléter', () => {
+  const v = E.nouveauBloc('video');
+  assert.deepEqual([v.type, v.titre, v.url, v.duree, v.resume, v.modifie], ['video', '', '', '', '', true]);
+});
+
+test('une vidéo non modifiée n\'est jamais bloquante, même mal écrite', () => {
+  const m = E.lire('# T\n\n!!! video "X"\n    https://exemple.org/pas-youtube\n');
+  assert.equal(E.verifier(m), null);                     // l'équipe corrigera : le contributeur n'y a pas touché
+  m.blocs[1].modifie = true;
+  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube.");
+});
+
+test('une vidéo incomplète dans un onglet ou un encadré est aussi signalée', () => {
+  const m = E.lire('# T\n\n!!! note\n    Texte\n');
+  const v = Object.assign(E.nouveauBloc('video'), { url: 'https://youtu.be/lMVnP_gSw5U' });
+  m.blocs[1].enfants.blocs.push(v);
+  assert.equal(E.verifier(m), 'Donnez un titre à la vidéo.');
+});
+
+test('identifiant YouTube : liens invalides ou vides', () => {
+  for (const lien of ['', null, undefined, 'https://youtu.be/court', 'lMVnP_gSw5U', 'https://www.youtube.com/']) {
+    assert.equal(E.identifiantYoutube(lien), null, String(lien));
+  }
+});

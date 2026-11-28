@@ -38,7 +38,7 @@ document.addEventListener("liguasso:contributions", function () {
     var aide = el("p", { classe: "proposition-aide",
       texte: type === "modification"
         ? (window.LiguassoEditeur
-            ? "Cliquez dans un texte pour le modifier ; la barre d'outils met en gras, en italique ou ajoute un lien. « + Ajouter » insère un paragraphe, une liste ou un encadré. Les éléments grisés (encadré Accès, captures, blocs communs) ne se modifient pas ici. L'équipe relira votre proposition avant toute publication."
+            ? "Cliquez dans un texte pour le modifier ; la barre d'outils met en gras, en italique ou ajoute un lien. « + Ajouter » insère un paragraphe, une liste, un encadré ou un tuto vidéo (collez simplement le lien YouTube). Les éléments grisés (encadré Accès, captures, blocs communs) ne se modifient pas ici. L'équipe relira votre proposition avant toute publication."
             : "Modifiez le texte ci-dessous. Il est écrit en Markdown : **gras**, « - » pour une liste, « ## » pour un titre. Laissez tels quels les blocs qui commencent par « !!! », « === » ou « --8<-- ». L'équipe relira votre proposition avant toute publication.")
         : "Décrivez la démarche, étape par étape : « + Ajouter » permet d'insérer une liste numérotée, un sous-titre ou un encadré. Pas besoin d'une mise en forme parfaite : l'équipe relira, complétera et ajoutera les captures d'écran avant publication." });
     var message = el("p", { classe: "commentaires-message", role: "status" });
@@ -149,6 +149,8 @@ document.addEventListener("liguasso:contributions", function () {
         message.textContent = "Tous les champs sont obligatoires.";
         return;
       }
+      var aCorriger = editeur && editeur.erreur();
+      if (aCorriger) { message.textContent = aCorriger; return; }
       var place = type === "nouvelle" ? placeDansLeMenu() : {};
       if (place.erreur) { message.textContent = place.erreur; return; }
       envoyer.disabled = true;

@@ -26,7 +26,7 @@ import re
 from pathlib import Path
 
 BLOC = re.compile(r'^!!! video "(?P<titre>[^"]+)"\n(?P<corps>(?:(?: {4}.*)?\n)+)', re.M)
-IDENTIFIANT = re.compile(r"(?:youtu\.be/|[?&]v=|/embed/)([A-Za-z0-9_-]{11})")
+IDENTIFIANT = re.compile(r"(?:youtu\.be/|[?&]v=|/embed/|/shorts/)([A-Za-z0-9_-]{11})")
 MAX_ACCUEIL = 3
 
 _videos: list[dict] = []          # recensement de la construction en cours
