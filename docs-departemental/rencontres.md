@@ -19,7 +19,7 @@ L'écran **Gestion des questionnaires** organise les questions posées lors de l
 
 ![Paramétrage des groupes](img/dep-rencontres-parametrage.png)
 
-!:let b:autoformat = v:fals!! warning "Enregistrez"
+!!! warning "Enregistrez"
     Rien n'est conservé tant que vous n'avez pas cliqué sur le bouton **Enregistrer**. Les boutons **Annuler** et **Enregistrer** sont en haut et en bas de l'écran.
 
 ## Retrouver une rencontre
