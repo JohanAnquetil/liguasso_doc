@@ -1,0 +1,5 @@
+# Le Markdown MkDocs utilise des encadrés et des blocs indentés.
+/docs-association/**/*.md
+/docs-departemental/**/*.md
+/commun/partiels/**/*.md
+/brouillons/**/*.md

@@ -1,6 +1,8 @@
 # Organiser les rencontres USEP
 
-!!! chemin "Accès" - Questionnaires : dans le menu, cliquez sur **Rencontres**, puis sur **Paramétrage**. - Rencontres : dans le menu, cliquez sur **Rencontres**, puis sur **Gérer les rencontres**.
+!!! chemin "Accès"
+    - Questionnaires : dans le menu, cliquez sur **Rencontres**, puis sur **Paramétrage**.
+    - Rencontres : dans le menu, cliquez sur **Rencontres**, puis sur **Gérer les rencontres**.
 
 Les rencontres sportives USEP organisées dans le département se déclarent dans Ligu'asso. Pour chaque saison, le comité définit le **questionnaire** rempli lors de la saisie d'une rencontre.
 
@@ -17,8 +19,8 @@ L'écran **Gestion des questionnaires** organise les questions posées lors de l
 
 ![Paramétrage des groupes](img/dep-rencontres-parametrage.png)
 
-!!! warning "Enregistrez"
-Rien n'est conservé tant que vous n'avez pas cliqué sur le bouton **Enregistrer**. Les boutons **Annuler** et **Enregistrer** sont en haut et en bas de l'écran.
+!:let b:autoformat = v:fals!! warning "Enregistrez"
+    Rien n'est conservé tant que vous n'avez pas cliqué sur le bouton **Enregistrer**. Les boutons **Annuler** et **Enregistrer** sont en haut et en bas de l'écran.
 
 ## Retrouver une rencontre
 
@@ -30,14 +32,14 @@ Dans le bloc **Recherche**, choisissez la **Saison**. Le **Département** est d�
 
 1. En haut de l'écran, choisissez la **Saison** de la rencontre, puis cliquez sur **Saisir une rencontre**.
 
-   ![Saisir une rencontre](img/dep-rencontres-saisie.png)
+    ![Saisir une rencontre](img/dep-rencontres-saisie.png)
 
 2. Le formulaire est découpé en blocs ; cliquez sur le bandeau d'un bloc pour l'ouvrir ou le refermer. Les champs suivis d'un astérisque **\*** sont obligatoires.
-   - **Informations principales** : **Intitulé de la rencontre**, **Organisateur de la rencontre**, **Date de la rencontre**, puis le **Code Postal** et la **Ville** du lieu ;
-   - **Rencontre sportive** et **Effectifs** : les questions du questionnaire.
+    - **Informations principales** : **Intitulé de la rencontre**, **Organisateur de la rencontre**, **Date de la rencontre**, puis le **Code Postal** et la **Ville** du lieu ;
+    - **Rencontre sportive** et **Effectifs** : les questions du questionnaire.
 3. Cliquez sur **Valider**.
 
-   ![Formulaire de rencontre](img/dep-rencontres-formulaire.png)
+    ![Formulaire de rencontre](img/dep-rencontres-formulaire.png)
 
 !!! warning "N'oubliez pas de valider"
-Sans clic sur **Valider**, la rencontre n'est pas enregistrée. **Retour** quitte le formulaire sans enregistrer.
+    Sans clic sur **Valider**, la rencontre n'est pas enregistrée. **Retour** quitte le formulaire sans enregistrer.
