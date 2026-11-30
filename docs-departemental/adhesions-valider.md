@@ -1,7 +1,7 @@
 # Valider des adhésions en masse
 
 !!! chemin "Accès"
-    Dans le menu, cliquez sur **Adhésion**, puis sur **Lots**, puis sur le bouton **Nouveau lot**.
+    Dans le menu, cliquez sur le bouton **Adhésion**, puis sur **Lots**, puis sur le bouton **Nouveau lot**.
 
 Pour valider un grand nombre d'adhésions, regroupez-les dans un lot et validez-le en une fois, plutôt que de les traiter une par une.
 
