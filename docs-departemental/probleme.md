@@ -70,4 +70,4 @@ Vérifiez que sa **famille de tarif** est **AUTRE - Autres produits**. S'il n'ap
 
 ---
 
-Votre situation n'est pas dans la liste ? Écrivez à **support.liguasso@laligue.org** ou appelez le **01 43 58 96 08**.
+Votre situation n'est pas dans la liste ? Écrivez à **support.liguasso@laligue.org**.

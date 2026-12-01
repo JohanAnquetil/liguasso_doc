@@ -42,4 +42,4 @@ Ces étapes figurent aussi dans le guide des associations, fiche « Se connecter
 Si le mail n'arrive pas, vérifiez l'**E-mail** enregistré pour la personne dans la liste des utilisateurs, et demandez-lui de regarder ses courriers indésirables.
 
 !!! warning "Pas de prise en main à distance"
-    Conformément au RGPD, les fédérations ne peuvent plus prendre le contrôle de l'espace d'une association. En cas de difficulté, l'association écrit à **support.liguasso@laligue.org** ou appelle le **01 43 58 96 08**.
+    Conformément au RGPD, les fédérations ne peuvent plus prendre le contrôle de l'espace d'une association. En cas de difficulté, l'association écrit à **support.liguasso@laligue.org**.

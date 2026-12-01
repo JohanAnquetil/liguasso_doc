@@ -36,13 +36,11 @@ L'import crée ou renouvelle de nombreuses adhésions en une seule fois, à part
 === "Élèves (USEP)"
 
     !!! tip "À faire avant"
-        Vérifiez vos classes, leurs niveaux et leurs enseignants dans [Sections et écoles](association-sections.md). L'import se fait **par classe** : préparez autant de fichiers que de classes.
+        Vérifiez que l'école existe dans [Gérer mes écoles](association-sections.md). La classe de chaque élève vient de la colonne **Classe** du fichier : si elle n'existe pas encore, l'import la crée dans l'école.
 
     **Étape 1.** Choisissez la **Catégorie d'adhérents** **Licenciés Usep Enfant** et la **Date de validation**, puis cliquez sur **suivant**.
 
-    **Étape 2.** Choisissez l'école et la classe des élèves du fichier.
-
-    ![Étape 2 — choix de la classe](img/eleves-etape2.png)
+    **Étape 2.** Choisissez l'**Ecole** : elle sera attribuée à tous les enfants du fichier.
 
     **Étape 3.** Sélectionnez le fichier, au format Excel ou CSV.
 
@@ -56,7 +54,7 @@ L'import crée ou renouvelle de nombreuses adhésions en une seule fois, à part
 
     ![Étape 5 — correction des anomalies](img/eleves-etape5.png)
 
-    **Étape 6.** Confirmez l'import.
+    **Étape 6.** Cliquez sur **Importer les données**.
 
     ![Étape 6](img/eleves-etape6.png)
 

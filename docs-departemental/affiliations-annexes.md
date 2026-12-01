@@ -1,9 +1,8 @@
-# Documents d'affiliation, sections et écoles
+# Documents d'affiliation et sections
 
 !!! chemin "Accès"
     - Documents d'affiliation : dans le menu, cliquez sur **Affiliation**, puis sur **Documents d'affiliation**.
     - Sections : dans le menu, cliquez sur **Affiliation**, puis sur **Gérer les sections**.
-    - Écoles : dans le menu, cliquez sur **Affiliation**, puis sur **Gérer les écoles**.
 
 ## Consulter les documents d'affiliation
 
@@ -28,9 +27,5 @@ Une association peut se découper en **sections**, par type de pratique (par exe
 
 ![Saisie d'une section](img/dep-sections-saisie.png)
 
-## Consulter les écoles d'une association
-
-Dans **Gérer les écoles**, choisissez la **Saison** et l'**Association**, puis cliquez sur **Afficher**.
-
-!!! tip "Avant d'importer des élèves"
-    L'import des élèves USEP se fait classe par classe : vérifiez d'abord que les écoles et les classes de l'association sont à jour. Voir [Importer un fichier d'adhésions](adhesions-import.md).
+!!! note "Écoles et classes"
+    Les écoles et leurs classes se consultent dans **Gérer les écoles**, et une nouvelle classe se crée par import d'un premier élève. Voir [Gérer les écoles et leurs classes](affiliations-ecoles.md).

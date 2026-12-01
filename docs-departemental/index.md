@@ -65,5 +65,5 @@ Vous préfacturez, suivez les règlements, puis exportez les écritures vers vot
 <div class="contact" markdown>
 **Une difficulté ?**
 Les situations les plus courantes sont dans [Ça ne marche pas comme prévu](probleme.md). Sinon, contactez le support :
-[support.liguasso@laligue.org](mailto:support.liguasso@laligue.org) · **01 43 58 96 08**
+[support.liguasso@laligue.org](mailto:support.liguasso@laligue.org)
 </div>

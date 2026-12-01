@@ -19,7 +19,8 @@ nav:
       - Lancer la campagne de réaffiliation: reaffiliation-campagne.md
       - Bulletins de ré-adhésion: reaffiliation-bulletins.md
       - Corriger une affiliation: affiliations-corriger.md
-      - Documents, sections et écoles: affiliations-annexes.md
+      - Documents et sections: affiliations-annexes.md
+      - Écoles et classes: affiliations-ecoles.md
       - Donner accès aux associations: utilisateurs-associations.md
   - Adhésions et licences:
       - Rechercher et gérer: adhesions-gerer.md

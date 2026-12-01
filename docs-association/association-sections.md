@@ -1,4 +1,4 @@
-# Gérer les sections et les écoles
+# Gérer les sections, les écoles et les classes
 
 !!! chemin "Accès"
     - Sections : dans le menu, cliquez sur **Mon association**, puis sur **Gérer mes sections**.
@@ -18,9 +18,18 @@ Une association peut se découper en **sections**, par type de pratique (par exe
 
 ![Saisie d'une section ou d'une école](img/sections-saisie.png)
 
-## Consulter les écoles d'une saison
+## Consulter les écoles et leurs classes
 
-Dans **Gérer mes écoles**, choisissez la **Saison**, puis cliquez sur **Afficher**.
+1. Dans **Gérer mes écoles**, choisissez la **Saison**, puis cliquez sur **Afficher**.
+2. Pour ouvrir une école, cliquez sur l'icône en forme d'œil, dans la colonne **Actions**.
 
-!!! tip "Avant d'importer des élèves"
-    L'import des élèves USEP se fait école par école et classe par classe : vérifiez d'abord que vos écoles et vos classes sont à jour. Voir [Importer un fichier d'adhésions](adherents-import.md).
+La fiche **Information de l'école** affiche le **Code RNE**, le **Nom**, l'adresse et le **Correspondant.e** de l'école. Le bloc **Liste des classes** affiche, pour chaque classe, son nom, son **Enseignant** et la **Liste des niveaux**.
+
+## Créer une nouvelle classe
+
+Une classe ne se crée pas dans **Gérer mes écoles** : elle se crée en important un premier élève. L'école doit déjà exister.
+
+1. Préparez un fichier Excel ou CSV avec les colonnes **Sexe**, **Nom**, **Prenom**, **Date de naissance**, **Classe** et **Niveau**. Dans la colonne **Classe**, indiquez le nom de la nouvelle classe, par exemple « A ». Dans la colonne **Niveau**, indiquez son niveau, par exemple « CM1 ».
+2. Importez ce fichier avec la catégorie **Licenciés Usep Enfant**, en choisissant l'école à l'étape 2. Voir [Importer un fichier d'adhésions](adherents-import.md).
+
+L'import crée l'adhésion de l'élève et ajoute sa classe à l'école, avec son niveau.

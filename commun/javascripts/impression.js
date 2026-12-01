@@ -89,6 +89,6 @@ document.addEventListener("DOMContentLoaded", function () {
       '<img src="' + logos + 'usep.png" alt="USEP">' +
       '<img src="' + logos + 'ligue-enseignement.png" alt="La Ligue de l\'enseignement">' +
     '</div>' +
-    '<p>' + (adressePdf || location.href.split(/[?#]/)[0]) + '<br>Support : support.liguasso@laligue.org · 01 43 58 96 08</p>';
+    '<p>' + (adressePdf || location.href.split(/[?#]/)[0]) + '<br>Support : support.liguasso@laligue.org</p>';
   article.appendChild(pied);
 });

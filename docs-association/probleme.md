@@ -48,4 +48,4 @@ Votre fédération ne l'a peut-être pas encore saisi. → [Consulter ses factur
 
 ---
 
-Votre situation n'est pas dans la liste ? Contactez votre **fédération départementale**. Si le problème ne peut pas être résolu à ce niveau, écrivez à **support.liguasso@laligue.org** ou appelez le **01 43 58 96 08**.
+Votre situation n'est pas dans la liste ? Contactez votre **fédération départementale**. Si le problème ne peut pas être résolu à ce niveau, écrivez à **support.liguasso@laligue.org**.
