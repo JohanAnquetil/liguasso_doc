@@ -280,25 +280,60 @@ dialog.proposition h2 { margin: 0 2rem .6rem 0; font-size: 1.1rem; font-weight: 
   font-weight: 700;
 }
 
-/* ---------- FAQ ---------- */
-.faq h3 {
-  margin-top: 1.6rem;
-  font-size: .95rem;
-  text-transform: uppercase;
-  letter-spacing: .04em;
-  color: var(--md-default-fg-color--light);
+/* ---------- FAQ (accueil) ----------
+   Bloc teinté ; chaque question est une carte blanche qui s'ouvre au clic,
+   avec un bouton rond « + » qui devient « × ». */
+.md-typeset .faq {
+  margin: 1rem 0 2rem; padding: 1.2rem 1.3rem 1.3rem; border-radius: 16px;
+  background:
+    radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--md-primary-fg-color) 9%, transparent), transparent 60%),
+    color-mix(in srgb, var(--md-primary-fg-color) 4%, var(--md-default-bg-color));
+  border: 1px solid color-mix(in srgb, var(--md-primary-fg-color) 14%, transparent);
 }
-.faq details.question {
-  border-radius: 8px;
-  border-color: var(--md-default-fg-color--lightest);
-  box-shadow: none;
+.md-typeset .faq h3 {
+  display: inline-block; margin: .2rem 0 .5rem; padding: .2em .8em; border-radius: 99px;
+  background: var(--md-primary-fg-color); color: var(--md-primary-bg-color);
+  font-size: .62rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
 }
-.faq details.question > summary {
-  background: transparent;
-  font-weight: 600;
+.md-typeset .faq h3:not(:first-child) { margin-top: 1.3rem; }
+.md-typeset .faq details.question {
+  --md-details-icon: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 5h2v14h-2zM5 11h14v2H5z"/></svg>');
+  margin: .55rem 0; padding: 0; border: 1px solid transparent; border-radius: 12px; overflow: hidden;
+  background: var(--md-default-bg-color); font-size: .78rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 2px 8px color-mix(in srgb, var(--md-primary-fg-color) 6%, transparent);
+  transition: box-shadow .2s ease, border-color .2s ease, transform .2s ease;
 }
-.faq details.question[open] {
-  border-color: var(--md-primary-fg-color);
+.md-typeset .faq details.question:hover { transform: translateY(-1px); border-color: color-mix(in srgb, var(--md-primary-fg-color) 30%, transparent); }
+.md-typeset .faq details.question[open] {
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 40%, transparent);
+  box-shadow: 0 8px 28px color-mix(in srgb, var(--md-primary-fg-color) 14%, transparent);
+}
+.md-typeset .faq details.question > summary {
+  margin: 0; padding: .95rem 3.4rem .95rem 1.1rem; border: 0; background: transparent;
+  font-size: .84rem; font-weight: 650; line-height: 1.4; color: var(--md-default-fg-color);
+}
+.md-typeset .faq details.question > summary:focus-visible { outline: 3px solid var(--md-accent-fg-color); outline-offset: -3px; border-radius: 12px; }
+/* Pastille ronde (::before) et signe + (::after) à droite */
+.md-typeset .faq details.question > summary::before {
+  left: auto; right: .9rem; top: 50%; width: 1.6rem; height: 1.6rem; transform: translateY(-50%);
+  border-radius: 50%; -webkit-mask-image: none; mask-image: none;
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+  transition: background-color .2s ease;
+}
+.md-typeset .faq details.question > summary::after {
+  right: 1.2rem; top: 50%; width: 1rem; height: 1rem; transform: translateY(-50%) rotate(0deg);
+  background-color: var(--md-primary-fg-color); transition: transform .25s ease, background-color .2s ease;
+}
+.md-typeset .faq details.question[open] > summary::before { background-color: var(--md-primary-fg-color); }
+.md-typeset .faq details.question[open] > summary::after { transform: translateY(-50%) rotate(135deg); background-color: var(--md-primary-bg-color); }
+.md-typeset .faq details.question > :not(summary) { margin-left: 1.1rem; margin-right: 1.1rem; }
+.md-typeset .faq details.question > :last-child { margin-bottom: 1rem; }
+.md-typeset .faq details.question > summary + * { margin-top: 0; padding-top: .8rem; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .faq details.question p, .md-typeset .faq details.question li { color: var(--md-default-fg-color--light); }
+.md-typeset .faq details.question strong { color: var(--md-default-fg-color); }
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .faq details.question, .md-typeset .faq details.question > summary::after { transition: none; }
+  .md-typeset .faq details.question:hover { transform: none; }
 }
 
 /* ---------- Encadré contact ---------- */
@@ -321,24 +356,6 @@ dialog.proposition h2 { margin: 0 2rem .6rem 0; font-size: 1.1rem; font-weight: 
 }
 .cartes a:hover { border-color: var(--md-primary-fg-color); transform: translateY(-2px); }
 
-/* FAQ : cartes repliables, plus aérées */
-.md-typeset .faq details.question {
-  margin: .6rem 0; border-width: 1px; border-radius: 10px; overflow: hidden;
-  background: var(--md-default-bg-color); transition: border-color .15s ease, box-shadow .15s ease;
-}
-.md-typeset .faq details.question:hover { border-color: color-mix(in srgb, var(--md-primary-fg-color) 45%, transparent); }
-.md-typeset .faq details.question[open] {
-  box-shadow: 0 4px 18px color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
-}
-.md-typeset .faq details.question > summary { padding-top: .75rem; padding-bottom: .75rem; font-size: .8rem; }
-.md-typeset .faq details.question[open] > summary {
-  background: color-mix(in srgb, var(--md-primary-fg-color) 6%, var(--md-default-bg-color));
-}
-.md-typeset .faq details.question > :not(summary) { font-size: .76rem; }
-
-/* Icône des questions de la FAQ aux couleurs de la charte (au lieu du vert) */
-.faq details.question > summary::before { background-color: var(--md-primary-fg-color); }
-.faq details.question > summary::after { color: var(--md-primary-fg-color); }
 .cartes a br { display: none; } /* <strong> passe déjà à la ligne */
 
 /* ---------- Tutos vidéo (hooks/videos.py, videos.js) ---------- */
