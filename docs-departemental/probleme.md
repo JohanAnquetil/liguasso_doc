@@ -14,7 +14,7 @@ Trois causes possibles :
 
 ## « Je ne peux pas changer le nom d'un membre du bureau »
 
-C'est voulu : seules les coordonnées d'un membre sont modifiables. Pour remplacer une personne, supprimez le membre, puis ajoutez le nouveau au même poste. → [Corriger une affiliation](affiliations-corriger.md)
+C'est voulu : seules les coordonnées d'un membre sont modifiables. Pour remplacer une personne, supprimez le membre, ajoutez le nouveau au même poste, puis allez au bout de la démarche et validez l'affiliation. → [Corriger une affiliation](affiliations-corriger.md)
 
 ## « Je ne retrouve pas des adhésions importées »
 

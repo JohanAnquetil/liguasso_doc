@@ -63,6 +63,18 @@ Vous préfacturez, suivez les règlements, puis exportez les écritures vers vot
 
 <div class="faq" markdown>
 
+### Affiliations
+
+??? question "Comment remplacer un membre du bureau d'une association ?"
+    On ne modifie pas le nom d'un membre du bureau : on **supprime** la personne qui occupe le poste, puis on **ajoute** la nouvelle. Changer le nom, le prénom ou la date de naissance transférerait les accès de l'ancien membre au nouveau.
+
+    1. Dans **Affiliation** > **Gérer les affiliations**, recherchez l'association, puis cliquez sur le bouton de modification.
+    2. À l'étape **Bureau et référents**, supprimez le membre qui occupe le poste.
+    3. Ajoutez la nouvelle personne au même poste avec **Ajouter**.
+    4. **Allez au bout de la démarche** et validez la nouvelle affiliation : sans cette validation, le changement n'est pas enregistré.
+
+    → [Corriger une affiliation](affiliations-corriger.md#remplacer-ou-supprimer-un-membre-du-bureau)
+
 ### Facturation et comptabilité
 
 ??? question "Une pièce est déséquilibrée de quelques centimes dans le transfert comptable : pourquoi ?"
