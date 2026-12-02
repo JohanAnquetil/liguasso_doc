@@ -90,7 +90,7 @@ Si la personne ajoutée existe déjà dans Ligu'asso, par exemple comme adhéren
     ![Caractéristique de l'association](img/usep-caracteristiques.png)
 
     !!! tip
-        Renseignez chaque école rattachée : c'est nécessaire pour souscrire au contrat d'établissement. Une école peut aussi y souscrire plus tard : voir [Souscrire au contrat d'établissement](affiliation-modifier.md#souscrire-au-contrat-detablissement-usep).
+        Renseignez chaque école rattachée : c'est nécessaire pour souscrire au contrat d'établissement. Une école peut aussi y souscrire plus tard : voir [Souscrire au contrat d'établissement](affiliation-contrat-etablissement.md).
 
     **Comité directeur.** Indiquez sa composition. Selon les statuts de l'USEP, il comprend pour une part des enfants scolarisés.
 
