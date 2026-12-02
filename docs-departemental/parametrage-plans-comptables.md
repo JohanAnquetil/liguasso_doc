@@ -33,13 +33,16 @@ Le paramétrage d'une structure comprend :
 - **Format** du fichier d'écritures, selon votre logiciel : **Sage i7**, **Sage 100c**, **Quadra / Quadratus** ou **Générique (pour Ciel, Ebp, etc)** ;
 - **Paramètres généraux** :
     - **Les données comptables ont été transférées jusqu'au** : la date jusqu'à laquelle les écritures ont déjà été transférées vers votre logiciel ;
-    - **Compte d'attente pour facturation de juin à décembre** : à activer pour que les factures de juin à décembre utilisent le **compte d'attente** de chaque produit (voir le plan comptable des produits, plus bas) ;
+    - **Compte d'attente pour facturation de juin à décembre** : à activer pour que les factures de fin d'année utilisent le **compte d'attente** de chaque produit (voir le plan comptable des produits, plus bas). Attention, Ligu'asso l'applique à tort dès juin (voir l'encadré ci-dessous) ;
     - **Inversé le sens au lieu d'avoir un montant négatif** : une écriture négative est passée dans le sens opposé, avec un montant positif.
 
 ![Modification du paramétrage comptable : journaux, compte général, compte tiers, format et paramètres généraux](img/dep-plans-export.png)
 
 !!! warning "Activez l'option pour utiliser les comptes d'attente"
-    Les comptes d'attente saisis dans le **Plan comptable des produits** ne sont utilisés que si l'option **Compte d'attente pour facturation de juin à décembre** est **activée** dans le paramétrage de la structure concernée (LIGUE, UFOLEP ou USEP). Si elle est désactivée, les factures de juin à décembre sont transférées sans compte d'attente, même quand chaque produit en a un.
+    Les comptes d'attente saisis dans le **Plan comptable des produits** ne sont utilisés que si l'option **Compte d'attente pour facturation de juin à décembre** est **activée** dans le paramétrage de la structure concernée (LIGUE, UFOLEP ou USEP). Si elle est désactivée, les factures sont transférées sans compte d'attente, même quand chaque produit en a un.
+
+!!! danger "Erreur connue : la période appliquée est fausse"
+    Le compte d'attente devrait concerner les factures de **septembre à décembre**. Ligu'asso l'applique à tort à celles de **juin à décembre**, comme l'indique le libellé de l'option. Les factures de juin, juillet et août passent donc elles aussi en compte d'attente : vérifiez-les avant le transfert vers votre logiciel de comptabilité.
 
 ## Plan comptable général et analytique : créer des comptes
 

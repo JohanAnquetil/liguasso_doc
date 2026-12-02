@@ -62,7 +62,7 @@ Des écritures n'ont pas de compte général (triangle rouge). Rattachez le prod
 
 ## « Le compte d'attente n'apparaît pas dans mes écritures »
 
-Activez l'option **Compte d'attente pour facturation de juin à décembre** dans **Paramétrage** > **Comptabilité** > **Paramétres comptables**, pour la structure concernée (LIGUE, UFOLEP ou USEP). Sans elle, les comptes d'attente saisis sur les produits ne sont pas utilisés. Vérifiez aussi que chaque produit a bien un compte d'attente. → [Paramètres comptables : régler l'export](parametrage-plans-comptables.md#parametres-comptables-regler-lexport)
+Activez l'option **Compte d'attente pour facturation de juin à décembre** dans **Paramétrage** > **Comptabilité** > **Paramétres comptables**, pour la structure concernée (LIGUE, UFOLEP ou USEP). Sans elle, les comptes d'attente saisis sur les produits ne sont pas utilisés. Vérifiez aussi que chaque produit a bien un compte d'attente. À l'inverse, si des factures de juin à août passent en compte d'attente, c'est une erreur connue de Ligu'asso : la période prévue est de septembre à décembre. → [Paramètres comptables : régler l'export](parametrage-plans-comptables.md#parametres-comptables-regler-lexport)
 
 ## « Un produit n'apparaît pas dans mes factures »
 
