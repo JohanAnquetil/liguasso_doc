@@ -25,6 +25,11 @@ Les icônes de la colonne **Actions** permettent de visualiser l'adhésion, de l
 
 ![Résultat de recherche](img/gerer-resultats.png)
 
+## Tuto vidéo : renouveler une licence adulte
+
+!!! video "Renouveler une licence adulte"
+    https://vimeo.com/1206503730/800917d36e · 1 min
+
 ## Les états d'une adhésion
 
 Le filtre **État** propose : **à réadhérer**, **en attente adh.**, **dossier à traiter**, **en cours**, **validée**, **refusée**, **rejetée**, **dévalidée** et **suspendue**. Les principaux :
