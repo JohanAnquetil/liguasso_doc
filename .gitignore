@@ -22,3 +22,7 @@ commentaires/__pycache__/
 commentaires/.pytest_cache/
 __pycache__/
 .pytest_cache/
+
+# Présentations et exports (fichiers de travail locaux)
+*.pptx
+*.pdf
