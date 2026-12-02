@@ -25,6 +25,12 @@ Le parcours dépend de la fédération : Ligue (secteur socioculturel), UFOLEP o
 
     --8<-- "parcours-adhesion-usep.md"
 
+## Tuto vidéo : créer une licence adulte (USEP)
+
+!!! video "Créer une licence adulte (USEP)"
+    https://vimeo.com/1206500740/82d6ddbed1 · 1 min
+    Démarche propre à l'USEP.
+
 ## Enregistrer et transmettre l'adhésion
 
 1. Sur le résumé, vérifiez les informations et les activités, puis cliquez sur **Enregistrer**.
