@@ -24,7 +24,8 @@ nav:
       - Rechercher et gérer: adherents-gerer.md
       - Enregistrer une adhésion: adherents-nouveau.md
       - Importer un fichier: adherents-import.md
-      - Lots et TIPO: adherents-lots.md
+      - Lots: adherents-lots.md
+      - Participants TIPO: adherents-tipo.md
       - Campagne de ré-adhésion: adherents-campagne.md
   - Factures et règlements: comptabilite.md
   - Statistiques: statistiques.md
