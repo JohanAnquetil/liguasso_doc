@@ -6,7 +6,7 @@ test.describe('Éditeur visuel : vidéos et titres', () => {
     await visiteur.ouvrir('/adhesions-import/');
     const fenetre = await visiteur.proposerUneModification();
     const carte = fenetre.editeur.locator('.editeur-video');
-    await expect(carte.getByLabel('Lien YouTube')).toHaveValue(/lMVnP_gSw5U/);
+    await expect(carte.getByLabel('Lien de la vidéo')).toHaveValue(/lMVnP_gSw5U/);
     await expect(carte.getByLabel('Titre de la vidéo')).toHaveValue('Importer un fichier de demandes de licence');
     await expect(carte.getByLabel('Durée')).toHaveValue('7 min');
     await expect(carte.locator('.editeur-video-etat')).toHaveText('✓ Vidéo YouTube reconnue');
@@ -19,13 +19,13 @@ test.describe('Éditeur visuel : vidéos et titres', () => {
 
     await fenetre.ajouterApres(fenetre.editeur.locator('.editeur-titre--1'), 'Tuto vidéo');
     const carte = fenetre.editeur.locator('.editeur-video');
-    await expect(carte.getByLabel('Lien YouTube')).toBeFocused();
-    await carte.getByLabel('Lien YouTube').fill('https://vimeo.com/12345');
-    await expect(carte.locator('.editeur-video-etat')).toHaveText("Ce lien n'est pas une vidéo YouTube.");
+    await expect(carte.getByLabel('Lien de la vidéo')).toBeFocused();
+    await carte.getByLabel('Lien de la vidéo').fill('https://exemple.org/12345');
+    await expect(carte.locator('.editeur-video-etat')).toHaveText("Ce lien n'est pas une vidéo YouTube ou Vimeo.");
     await fenetre.envoyer({ resume, pseudo: 'Sam' });
-    await expect(fenetre.message).toHaveText("Ce lien n'est pas une vidéo YouTube.");
+    await expect(fenetre.message).toHaveText("Ce lien n'est pas une vidéo YouTube ou Vimeo.");
 
-    await carte.getByLabel('Lien YouTube').fill('https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=12');
+    await carte.getByLabel('Lien de la vidéo').fill('https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=12');
     await expect(carte.locator('.editeur-video-etat')).toHaveText('✓ Vidéo YouTube reconnue');
     await fenetre.envoyer({ resume, pseudo: 'Sam' });
     await expect(fenetre.message).toHaveText('Donnez un titre à la vidéo.');
