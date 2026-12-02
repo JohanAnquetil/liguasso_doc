@@ -11,9 +11,6 @@ hide:
 
 Affilier une association, valider des adhésions, facturer, exporter vers la comptabilité : tout est expliqué pas à pas, avec des captures d'écran.
 
-[Créer une affiliation](affiliations-creer.md){ .md-button .md-button--primary }
-[Ça ne marche pas comme prévu ?](probleme.md){ .md-button }
-
 </div>
 
 ## En vidéo
