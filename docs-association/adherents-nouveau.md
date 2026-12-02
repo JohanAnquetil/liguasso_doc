@@ -35,6 +35,10 @@ Le parcours dépend de la fédération : Ligue (secteur socioculturel), UFOLEP o
     https://www.youtube-nocookie.com/embed/9eyWGLjNKqw · 7 min
     Parcours d'adhésion d'un adhérent socioculturel, jusqu'à l'enregistrement.
 
+!!! video "Demander une licence sports mécaniques (UFOLEP)"
+    https://www.youtube-nocookie.com/embed/qTjboVOtFdY · 11 min
+    Exemple de l'UFOLEP 44 pour une licence auto ou moto : renouvellement ou nouvelle licence, numéro CASM, honorabilité, certificat médical, puis transmission à la fédération. Les consignes sur l'envoi du certificat médical sont propres à ce comité : suivez celles du vôtre.
+
 ## Enregistrer et transmettre l'adhésion
 
 1. Sur le résumé, vérifiez les informations et les activités, puis cliquez sur **Enregistrer**.
