@@ -10,6 +10,11 @@ Chaque saison, l'association renouvelle son affiliation à la Ligue de l'enseign
 
 ![Bouton Renouveler son affiliation](img/affiliation-renouveler.png)
 
+## Tuto vidéo : affilier son association
+
+!!! video "Affilier son association"
+    https://vimeo.com/1206472283/9edacda4db · 4 min
+
 ## Les étapes communes
 
 À chaque étape, vérifiez les informations et corrigez ce qui a changé. Les champs marqués d'un astérisque **\*** sont obligatoires pour passer à l'étape suivante.

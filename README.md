@@ -175,15 +175,19 @@ Dans la fiche concernée, à l'endroit voulu :
         https://www.youtube-nocookie.com/embed/lMVnP_gSw5U · 7 min
         Choisir la saison et le type de licence, déposer le fichier CSV, puis vérifier l'import.
 
-1re ligne : l'adresse YouTube (`youtube-nocookie.com/embed/…`, `watch?v=…` ou `youtu.be/…`) et
-la durée ; lignes suivantes (facultatif) : ce qu'on apprend dans la vidéo.
+1re ligne : l'adresse YouTube (`youtube-nocookie.com/embed/…`, `watch?v=…` ou `youtu.be/…`)
+ou Vimeo (`vimeo.com/123456789`, ou `vimeo.com/123456789/abcdef1234` pour une vidéo non répertoriée :
+gardez la clé après la barre, sans elle le lecteur refuse la vidéo) et la durée ; lignes suivantes (facultatif) : ce qu'on apprend dans la vidéo.
 
 La vidéo apparaît alors automatiquement (`hooks/videos.py`, `commun/javascripts/videos.js`) :
 en carte dans la fiche, avec un ▶ dans le menu, dans le bloc « En vidéo » de l'accueil
 (`<!-- videos:accueil -->`) et dans la page « Tutos vidéo » (`<!-- videos:toutes -->`).
-YouTube (`youtube-nocookie`) ne se charge qu'au clic. Pour une image d'aperçu servie par le
-guide (aucune requête vers Google avant le clic), ajoutez `commun/img/videos/<identifiant>.jpg` ;
-sinon celle de YouTube est utilisée.
+Le lecteur (YouTube sans cookie, ou Vimeo sans suivi) ne se charge qu'au clic. Pour une image
+d'aperçu servie par le guide (aucune requête vers YouTube ou Vimeo avant le clic), ajoutez
+`commun/img/videos/<identifiant>.jpg` ; sinon celle de YouTube est utilisée. Vimeo n'ayant pas
+d'image à adresse fixe, cette image est à déposer pour chaque vidéo Vimeo (sinon fond noir) :
+son adresse est le champ `thumbnail_url` de `https://vimeo.com/api/oembed.json?url=<lien de la vidéo>`
+(remplacer la taille finale `d_295x166` par `d_640x360`).
 
 ## Notes techniques
 

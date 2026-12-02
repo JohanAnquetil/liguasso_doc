@@ -123,6 +123,9 @@ test('le lien collé, quel que soit son format, devient le lien sans cookie', ()
     assert.equal(E.identifiantYoutube(lien), 'lMVnP_gSw5U', lien);
   }
   assert.equal(E.identifiantYoutube('https://vimeo.com/123456'), null);
+  assert.equal(E.lienVideo('https://vimeo.com/1206472283/9edacda4db?fl=pl&fe=vl'), 'https://vimeo.com/1206472283/9edacda4db');
+  assert.equal(E.lienVideo('https://player.vimeo.com/video/1206472283?h=9edacda4db'), 'https://vimeo.com/1206472283/9edacda4db');
+  assert.equal(E.lienVideo('https://vimeo.com/123456'), 'https://vimeo.com/123456');
   const m = E.lire('# T\n');
   const v = Object.assign(E.nouveauBloc('video'), { titre: 'Mon "tuto"', url: 'https://youtu.be/lMVnP_gSw5U', duree: '', resume: '  À  voir. ' });
   m.blocs.push(v);
@@ -133,9 +136,11 @@ test('une vidéo incomplète bloque l\'envoi avec un message clair', () => {
   const m = E.lire('# T\n');
   const v = E.nouveauBloc('video');
   m.blocs.push(v);
-  assert.equal(E.verifier(m), 'Collez le lien YouTube de la vidéo.');
-  v.url = 'https://vimeo.com/1';
-  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube.");
+  assert.equal(E.verifier(m), 'Collez le lien YouTube ou Vimeo de la vidéo.');
+  v.url = 'https://exemple.org/1';
+  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube ou Vimeo.");
+  v.url = 'https://vimeo.com/1206472283/9edacda4db';
+  assert.equal(E.verifier(m), 'Donnez un titre à la vidéo.');
   v.url = 'https://youtu.be/lMVnP_gSw5U';
   assert.equal(E.verifier(m), 'Donnez un titre à la vidéo.');
   v.titre = 'Titre';
@@ -143,7 +148,7 @@ test('une vidéo incomplète bloque l\'envoi avec un message clair', () => {
 });
 
 test('les vidéos des vraies fiches sont toutes valides et intactes', () => {
-  for (const f of ['docs-departemental/adhesions-import.md', 'docs-departemental/utilisateurs-associations.md', 'docs-association/connexion.md']) {
+  for (const f of ['docs-departemental/adhesions-import.md', 'docs-departemental/utilisateurs-associations.md', 'docs-association/connexion.md', 'docs-association/affiliation.md']) {
     const m = E.lire(fs.readFileSync(path.join(RACINE, f), 'utf8'));
     const v = m.blocs.filter((b) => b.type === 'video');
     assert.equal(v.length, 1, f);
@@ -177,7 +182,7 @@ test('une vidéo non modifiée n\'est jamais bloquante, même mal écrite', () =
   const m = E.lire('# T\n\n!!! video "X"\n    https://exemple.org/pas-youtube\n');
   assert.equal(E.verifier(m), null);                     // l'équipe corrigera : le contributeur n'y a pas touché
   m.blocs[1].modifie = true;
-  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube.");
+  assert.equal(E.verifier(m), "Ce lien n'est pas une vidéo YouTube ou Vimeo.");
 });
 
 test('une vidéo incomplète dans un onglet ou un encadré est aussi signalée', () => {

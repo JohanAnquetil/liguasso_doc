@@ -2,7 +2,7 @@
 //
 // La fiche (Markdown MkDocs) est découpée en blocs :
 // - modifiables : titres, paragraphes, listes, encadrés (Attention, Astuce…), onglets ;
-// - vidéos : lien YouTube, titre, durée, résumé (ajout par « + Ajouter → Tuto vidéo ») ;
+// - vidéos : lien YouTube ou Vimeo, titre, durée, résumé (ajout par « + Ajouter → Tuto vidéo ») ;
 // - verrouillés : encadré « Accès », captures, blocs communs (--8<--), HTML, tableaux…
 // Un bloc qui n'a pas été touché est réécrit mot pour mot : la proposition ne contient que
 // les vrais changements. Un « mode avancé » donne accès au texte brut.
@@ -22,7 +22,8 @@
   var IMAGE = /^!\[([^\]]*)\]\(([^)\s]+)[^)]*\)(\{[^}]*\})?\s*$/;
   var PUCE = /^([-*+]|\d+[.)])\s+(.*)$/;
   var VERROUILLES = { chemin: "Encadré « Accès » (chemin dans le menu)" };
-  var YOUTUBE = /(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/;   // même règle que hooks/videos.py
+  var YOUTUBE = /(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/;   // mêmes règles que hooks/videos.py
+  var VIMEO = /vimeo\.com\/(?:video\/)?(\d+)(?:\/([0-9a-f]{6,}))?(?:\S*?[?&]h=([0-9a-f]{6,}))?/;
   var TYPES_ENCADRE = { warning: "Attention", tip: "Astuce", note: "Remarque", example: "Exemple",
     info: "Info", danger: "Attention", question: "Question", success: "Réussite" };
 
@@ -208,8 +209,7 @@
         return b.marque + " " + b.genre + (b.titre !== null && b.titre !== undefined ? ' "' + b.titre.replace(/"/g, "'") + '"' : "") +
           "\n" + indenter(ecrireEnfants(b.enfants));
       case "video": {
-        var id = identifiantYoutube(b.url);
-        var lien = id ? "https://www.youtube-nocookie.com/embed/" + id : b.url.trim();
+        var lien = lienVideo(b.url) || b.url.trim();
         return '!!! video "' + b.titre.trim().replace(/"/g, "'") + '"\n    ' + lien + (b.duree.trim() ? " · " + b.duree.trim() : "") +
           (b.resume.trim() ? "\n    " + b.resume.trim().replace(/\s+/g, " ") : "");
       }
@@ -236,9 +236,25 @@
     return m ? m[1] : null;
   }
 
+  // Plateforme reconnue (« YouTube », « Vimeo ») ou null
+  function plateformeVideo(url) {
+    if (identifiantYoutube(url)) return "YouTube";
+    return VIMEO.test((url || "").trim()) ? "Vimeo" : null;
+  }
+
+  // Lien tel qu'il s'écrit dans la fiche : YouTube sans cookie, Vimeo avec sa clé de lien privé
+  function lienVideo(url) {
+    var id = identifiantYoutube(url);
+    if (id) return "https://www.youtube-nocookie.com/embed/" + id;
+    var m = VIMEO.exec((url || "").trim());
+    if (!m) return null;
+    var cle = m[2] || m[3];
+    return "https://vimeo.com/" + m[1] + (cle ? "/" + cle : "");
+  }
+
   function erreurVideo(b) {
-    if (!b.url.trim()) return "Collez le lien YouTube de la vidéo.";
-    if (!identifiantYoutube(b.url)) return "Ce lien n'est pas une vidéo YouTube.";
+    if (!b.url.trim()) return "Collez le lien YouTube ou Vimeo de la vidéo.";
+    if (!plateformeVideo(b.url)) return "Ce lien n'est pas une vidéo YouTube ou Vimeo.";
     if (!b.titre.trim()) return "Donnez un titre à la vidéo.";
     return null;
   }
@@ -430,7 +446,7 @@
       menu.hidden = true;
       var choix = [["paragraphe", "Paragraphe"], ["titre", "Sous-titre"], ["puces", "Liste à puces"], ["numeros", "Liste numérotée"],
        ["warning", "Encadré « Attention »"], ["tip", "Encadré « Astuce »"], ["note", "Encadré « Remarque »"]];
-      if (!chemin.length) choix.push(["video", "Tuto vidéo (YouTube)"]);   // pas dans un encadré : le guide ne l'y reconnaît pas
+      if (!chemin.length) choix.push(["video", "Tuto vidéo (YouTube ou Vimeo)"]);   // pas dans un encadré : le guide ne l'y reconnaît pas
       choix.forEach(function (c) {
         var o = el("button", "editeur-choix", c[1]); o.type = "button";
         o.addEventListener("click", function () {
@@ -533,14 +549,14 @@
             return c;
           }
           function majEtat() {
-            var id = identifiantYoutube(b.url);
-            etat.textContent = !b.url.trim() ? "" : id ? "\u2713 Vidéo YouTube reconnue" : "Ce lien n'est pas une vidéo YouTube.";
+            var id = plateformeVideo(b.url);
+            etat.textContent = !b.url.trim() ? "" : id ? "\u2713 Vidéo " + id + " reconnue" : "Ce lien n'est pas une vidéo YouTube ou Vimeo.";
             etat.className = "editeur-video-etat" + (b.url.trim() ? (id ? " editeur-video-etat--ok" : " editeur-video-etat--erreur") : "");
           }
           var ligneV = el("div", "editeur-video-ligne");
           ligneV.append(champVideo("titre", "editeur-video-titre", "Titre de la vidéo", "Titre de la vidéo"),
                         champVideo("duree", "editeur-video-duree", "Durée (ex. 7 min)", "Durée"));
-          carte.append(champVideo("url", "editeur-video-lien", "Lien YouTube (barre d'adresse ou bouton « Partager »)", "Lien YouTube"),
+          carte.append(champVideo("url", "editeur-video-lien", "Lien YouTube ou Vimeo (barre d'adresse ou bouton « Partager »)", "Lien de la vidéo"),
                        etat, ligneV,
                        champVideo("resume", "editeur-video-resume", "Ce qu'on apprend dans la vidéo (facultatif)", "Résumé"));
           majEtat();
@@ -632,7 +648,7 @@
   }
 
   var api = { lire: lire, ecrire: ecrire, versHtml: versHtml, versMarkdown: versMarkdown, creer: creer, nouveauBloc: nouveauBloc,
-    identifiantYoutube: identifiantYoutube, verifier: verifier };
+    identifiantYoutube: identifiantYoutube, lienVideo: lienVideo, verifier: verifier };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else racine.LiguassoEditeur = api;
 })(typeof window !== "undefined" ? window : globalThis);

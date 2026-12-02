@@ -1,11 +1,11 @@
-// Tutos vidéo : lecture au clic (youtube-nocookie) et repère ▶ dans le menu.
+// Tutos vidéo : lecture au clic (YouTube sans cookie ou Vimeo) et repère ▶ dans le menu.
 // Les cartes et vignettes sont produites à la construction par hooks/videos.py.
 document.addEventListener("DOMContentLoaded", function () {
-  // Lecture : l'image d'aperçu est remplacée par le lecteur YouTube seulement au clic
+  // Lecture : l'image d'aperçu est remplacée par le lecteur seulement au clic
   document.querySelectorAll(".tuto-video__lecteur").forEach(function (bouton) {
     bouton.addEventListener("click", function () {
       var cadre = document.createElement("iframe");
-      cadre.src = "https://www.youtube-nocookie.com/embed/" + bouton.dataset.youtube + "?autoplay=1&rel=0";
+      cadre.src = bouton.dataset.lecteur + "&autoplay=1";
       cadre.title = bouton.getAttribute("aria-label");
       cadre.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
       cadre.allowFullscreen = true;
