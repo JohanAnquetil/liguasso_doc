@@ -126,6 +126,8 @@ test('le lien collé, quel que soit son format, devient le lien sans cookie', ()
   assert.equal(E.lienVideo('https://vimeo.com/1206472283/9edacda4db?fl=pl&fe=vl'), 'https://vimeo.com/1206472283/9edacda4db');
   assert.equal(E.lienVideo('https://player.vimeo.com/video/1206472283?h=9edacda4db'), 'https://vimeo.com/1206472283/9edacda4db');
   assert.equal(E.lienVideo('https://vimeo.com/123456'), 'https://vimeo.com/123456');
+  assert.equal(E.lienVideo('https://x-my.sharepoint.com/:v:/g/personal/prenom_organisation_org/IQAUtFGrj3JLQK01lKYmgmL7AVF5nozHRqFQ6ohdAB1h07w?nav=eyJ&e=BMnB7F'),
+    'https://x-my.sharepoint.com/:v:/g/personal/prenom_organisation_org/IQAUtFGrj3JLQK01lKYmgmL7AVF5nozHRqFQ6ohdAB1h07w?e=BMnB7F');
   const m = E.lire('# T\n');
   const v = Object.assign(E.nouveauBloc('video'), { titre: 'Mon "tuto"', url: 'https://youtu.be/lMVnP_gSw5U', duree: '', resume: '  À  voir. ' });
   m.blocs.push(v);
@@ -151,7 +153,8 @@ test('les vidéos des vraies fiches sont toutes valides et intactes', () => {
   for (const f of ['docs-departemental/adhesions-import.md', 'docs-departemental/utilisateurs-associations.md', 'docs-association/connexion.md', 'docs-association/affiliation.md',
     'docs-association/adherents-gerer.md',
     'docs-association/adherents-nouveau.md',
-    'docs-association/affiliation-contrat-etablissement.md']) {
+    'docs-association/affiliation-contrat-etablissement.md',
+    'docs-association/adherents-lots.md']) {
     const m = E.lire(fs.readFileSync(path.join(RACINE, f), 'utf8'));
     const v = m.blocs.filter((b) => b.type === 'video');
     assert.equal(v.length, 1, f);

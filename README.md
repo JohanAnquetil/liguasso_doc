@@ -177,7 +177,10 @@ Dans la fiche concernée, à l'endroit voulu :
 
 1re ligne : l'adresse YouTube (`youtube-nocookie.com/embed/…`, `watch?v=…` ou `youtu.be/…`)
 ou Vimeo (`vimeo.com/123456789`, ou `vimeo.com/123456789/abcdef1234` pour une vidéo non répertoriée :
-gardez la clé après la barre, sans elle le lecteur refuse la vidéo) et la durée ; lignes suivantes (facultatif) : ce qu'on apprend dans la vidéo.
+gardez la clé après la barre, sans elle le lecteur refuse la vidéo), ou un lien de partage
+SharePoint « Toute personne disposant du lien » (`….sharepoint.com/:v:/…?e=…`), puis la durée.
+SharePoint refuse d'être affiché dans une autre page : la carte ouvre alors la vidéo dans un nouvel
+onglet, et son image d'aperçu est à déposer dans `commun/img/videos/` ; lignes suivantes (facultatif) : ce qu'on apprend dans la vidéo.
 
 La vidéo apparaît alors automatiquement (`hooks/videos.py`, `commun/javascripts/videos.js`) :
 en carte dans la fiche, avec un ▶ dans le menu, dans le bloc « En vidéo » de l'accueil

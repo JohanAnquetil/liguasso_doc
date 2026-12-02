@@ -2,7 +2,7 @@
 //
 // La fiche (Markdown MkDocs) est découpée en blocs :
 // - modifiables : titres, paragraphes, listes, encadrés (Attention, Astuce…), onglets ;
-// - vidéos : lien YouTube ou Vimeo, titre, durée, résumé (ajout par « + Ajouter → Tuto vidéo ») ;
+// - vidéos : lien YouTube, Vimeo ou SharePoint, titre, durée, résumé (ajout par « + Ajouter → Tuto vidéo ») ;
 // - verrouillés : encadré « Accès », captures, blocs communs (--8<--), HTML, tableaux…
 // Un bloc qui n'a pas été touché est réécrit mot pour mot : la proposition ne contient que
 // les vrais changements. Un « mode avancé » donne accès au texte brut.
@@ -23,6 +23,7 @@
   var PUCE = /^([-*+]|\d+[.)])\s+(.*)$/;
   var VERROUILLES = { chemin: "Encadré « Accès » (chemin dans le menu)" };
   var YOUTUBE = /(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/;   // mêmes règles que hooks/videos.py
+  var SHAREPOINT = /(https:\/\/[\w.-]+\.sharepoint\.com\/:v:\/\S+?\/[A-Za-z0-9_-]{20,})(?=[?#\s]|$)(?:\?(?:\S*?&)?e=([A-Za-z0-9]+))?/;
   var VIMEO = /vimeo\.com\/(?:video\/)?(\d+)(?:\/([0-9a-f]{6,}))?(?:\S*?[?&]h=([0-9a-f]{6,}))?/;
   var TYPES_ENCADRE = { warning: "Attention", tip: "Astuce", note: "Remarque", example: "Exemple",
     info: "Info", danger: "Attention", question: "Question", success: "Réussite" };
@@ -236,10 +237,11 @@
     return m ? m[1] : null;
   }
 
-  // Plateforme reconnue (« YouTube », « Vimeo ») ou null
+  // Plateforme reconnue (« YouTube », « Vimeo », « SharePoint ») ou null
   function plateformeVideo(url) {
     if (identifiantYoutube(url)) return "YouTube";
-    return VIMEO.test((url || "").trim()) ? "Vimeo" : null;
+    if (VIMEO.test((url || "").trim())) return "Vimeo";
+    return SHAREPOINT.test((url || "").trim()) ? "SharePoint" : null;
   }
 
   // Lien tel qu'il s'écrit dans la fiche : YouTube sans cookie, Vimeo avec sa clé de lien privé
@@ -247,7 +249,10 @@
     var id = identifiantYoutube(url);
     if (id) return "https://www.youtube-nocookie.com/embed/" + id;
     var m = VIMEO.exec((url || "").trim());
-    if (!m) return null;
+    if (!m) {
+      var s = SHAREPOINT.exec((url || "").trim());   // lien de partage, sans les paramètres de suivi
+      return s ? s[1] + (s[2] ? "?e=" + s[2] : "") : null;
+    }
     var cle = m[2] || m[3];
     return "https://vimeo.com/" + m[1] + (cle ? "/" + cle : "");
   }

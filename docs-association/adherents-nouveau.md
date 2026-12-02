@@ -36,6 +36,9 @@ Le parcours dépend de la fédération : Ligue (secteur socioculturel), UFOLEP o
 1. Sur le résumé, vérifiez les informations et les activités, puis cliquez sur **Enregistrer**.
 2. Cliquez sur **Transmettre à la fédération** et confirmez.
 
+!!! tip "Plusieurs adhésions à saisir ?"
+    Enregistrez-les sans les transmettre, puis transmettez-les toutes d'un coup avec un [lot](adherents-lots.md#transmettre-plusieurs-adhesions-en-une-fois).
+
 ![Résumé de l'adhésion](img/nouvelle-adhesion-resume.png)
 
 ![Transmettre à la fédération](img/nouvelle-adhesion-transmettre.png)

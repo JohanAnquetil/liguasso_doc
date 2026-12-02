@@ -32,6 +32,17 @@ def test_vimeo_reconnu_avec_sa_cle(videos, adresse, cle):
     assert (v["id"], v["plateforme"], v["cle"], v["duree"]) == ("1206472283", "vimeo", cle, "4 min")
 
 
+def test_sharepoint_ouvert_dans_un_nouvel_onglet(videos, tmp_path):
+    adresse = ("https://x-my.sharepoint.com/:v:/g/personal/prenom_organisation_org/IQAUtFGrj3JLQK01lKYmgmL7AVF5nozHRqFQ6ohdAB1h07w"
+               "?nav=eyJyZWZl&e=BMnB7F")
+    v = videos._lire("T", f"    {adresse} · 4 min\n")
+    assert (v["id"], v["plateforme"]) == ("IQAUtFGrj3JLQK01lKYmgmL7AVF5nozHRqFQ6ohdAB1h07w", "sharepoint")
+    assert v["lien"].endswith("h07w?e=BMnB7F")                                         # sans le paramètre nav
+    html = videos._carte(v, page("lots/"), {"docs_dir": str(tmp_path)})
+    assert f'<a class="tuto-video__lecteur" href="{v["lien"]}" target="_blank"' in html and "data-lecteur" not in html
+    assert "nouvel onglet" in html
+
+
 def test_carte_vimeo(videos, tmp_path):
     v = {"id": "1206472283", "plateforme": "vimeo", "cle": "9edacda4db", "titre": "T", "duree": "", "resume": ""}
     html = videos._carte(v, page("affiliation/"), {"docs_dir": str(tmp_path)})
