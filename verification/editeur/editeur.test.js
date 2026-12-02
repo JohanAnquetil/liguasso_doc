@@ -155,7 +155,8 @@ test('les vidéos des vraies fiches sont toutes valides et intactes', () => {
     'docs-association/adherents-nouveau.md',
     'docs-association/affiliation-contrat-etablissement.md',
     'docs-association/adherents-lots.md',
-    'docs-association/adherents-import.md']) {
+    'docs-association/adherents-import.md',
+    'docs-association/affiliation-modifier.md']) {
     const m = E.lire(fs.readFileSync(path.join(RACINE, f), 'utf8'));
     const v = m.blocs.filter((b) => b.type === 'video');
     assert.ok(v.length >= 1, f);
