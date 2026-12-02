@@ -59,6 +59,36 @@ Vous préfacturez, suivez les règlements, puis exportez les écritures vers vot
 [**Limitations connues**<br><span>Ce qui ne marche pas encore, et comment faire en attendant</span>](limitations.md)
 </div>
 
+## Questions fréquentes
+
+<div class="faq" markdown>
+
+### Facturation et comptabilité
+
+??? question "Une pièce est déséquilibrée de quelques centimes dans le transfert comptable : pourquoi ?"
+    C'est un **problème connu**, il ne vient pas d'une erreur de votre part.
+
+    Dans certains cas, Ligu'asso arrondit les montants différemment entre le total de la facture et ses lignes de détail (ventilation entre les quote-parts fédé, Ligue, UFOLEP/USEP, assurance…). Il peut alors y avoir un écart de quelques centimes entre le débit et le crédit d'une même pièce. Cela arrive surtout quand un tarif a été modifié en cours de saison.
+
+    Le prestataire est en train de corriger le problème. **Vous n'avez rien à faire** : les pièces concernées seront corrigées une fois le correctif livré.
+
+    Un écart de **plusieurs euros** n'a pas la même origine (ligne manquante, compte non renseigné…) : dans ce cas, [contactez le support](mailto:support.liguasso@laligue.org).
+
+??? question "Mon produit n'apparaît pas dans la facture que je suis en train d'éditer"
+    Ouvrez le produit dans **Paramétrage** > **Facturation** > **Gestion des produits** et vérifiez sa **Famille de tarif** : elle doit être **AUTRE - Autres produits**. Avec une autre famille (adhésion, affiliation), le produit ne peut pas être ajouté à une facture.
+
+    Si le produit n'apparaît pas non plus dans la liste des produits, décochez **Mes produits** et **Produits calculés**, puis relancez la recherche. → [Créer et gérer les produits facturés](parametrage-produits.md)
+
+??? question "Mon produit ne passe pas en compte d'attente"
+    Deux réglages sont nécessaires :
+
+    1. dans **Paramétrage** > **Comptabilité** > **Paramétres comptables**, pour la structure concernée (LIGUE, UFOLEP ou USEP), activez l'option **Compte d'attente pour facturation de juin à décembre** ;
+    2. dans le **Plan comptable des produits**, vérifiez que le produit a bien un **compte d'attente**.
+
+    Attention : Ligu'asso applique à tort le compte d'attente dès juin, au lieu de septembre. → [Paramètres comptables](parametrage-comptable.md)
+
+</div>
+
 <div class="contact" markdown>
 **Une difficulté ?**
 Les situations les plus courantes sont dans [Ça ne marche pas comme prévu](probleme.md). Sinon, contactez le support :

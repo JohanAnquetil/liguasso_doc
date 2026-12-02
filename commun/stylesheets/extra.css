@@ -321,6 +321,21 @@ dialog.proposition h2 { margin: 0 2rem .6rem 0; font-size: 1.1rem; font-weight: 
 }
 .cartes a:hover { border-color: var(--md-primary-fg-color); transform: translateY(-2px); }
 
+/* FAQ : cartes repliables, plus aérées */
+.md-typeset .faq details.question {
+  margin: .6rem 0; border-width: 1px; border-radius: 10px; overflow: hidden;
+  background: var(--md-default-bg-color); transition: border-color .15s ease, box-shadow .15s ease;
+}
+.md-typeset .faq details.question:hover { border-color: color-mix(in srgb, var(--md-primary-fg-color) 45%, transparent); }
+.md-typeset .faq details.question[open] {
+  box-shadow: 0 4px 18px color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+}
+.md-typeset .faq details.question > summary { padding-top: .75rem; padding-bottom: .75rem; font-size: .8rem; }
+.md-typeset .faq details.question[open] > summary {
+  background: color-mix(in srgb, var(--md-primary-fg-color) 6%, var(--md-default-bg-color));
+}
+.md-typeset .faq details.question > :not(summary) { font-size: .76rem; }
+
 /* Icône des questions de la FAQ aux couleurs de la charte (au lieu du vert) */
 .faq details.question > summary::before { background-color: var(--md-primary-fg-color); }
 .faq details.question > summary::after { color: var(--md-primary-fg-color); }

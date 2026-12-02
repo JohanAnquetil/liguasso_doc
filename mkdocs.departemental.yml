@@ -40,5 +40,6 @@ nav:
   - Actualités: actualites.md
   - Paramétrage:
       - Produits et tarifs: parametrage-produits.md
+      - Paramètres comptables: parametrage-comptable.md
       - Plans comptables: parametrage-plans-comptables.md
       - Champs supplémentaires: parametrage-champs.md
