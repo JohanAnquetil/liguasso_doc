@@ -57,6 +57,12 @@
 .md-footer {
   border-top: 1px solid var(--md-default-fg-color--lightest);
 }
+/* Sur grand écran, le menu latéral occupe la gauche : le pied de page (liens Précédent /
+   Suivant, mentions) s'aligne sur le contenu au lieu de commencer sous le menu.
+   12.1rem = largeur du menu latéral de Material, 1.2rem = marge du contenu. */
+@media screen and (min-width: 76.25em) {
+  .md-footer__inner.md-grid, .md-footer-meta__inner.md-grid { padding-left: calc(12.1rem + 1.2rem - .6rem); }
+}
 /* Encadré « Accès » en tête de page : chemin dans le menu de Ligu'asso
    Syntaxe :  !!! chemin "Accès"
                   **Adhésion** › **Lots**                                  */
