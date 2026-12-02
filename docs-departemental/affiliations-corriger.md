@@ -18,6 +18,7 @@
     ![Supprimer un membre](img/dep-membre-supprimer.png)
 
 4. Pour remplacer la personne, ajoutez un nouveau membre au même poste avec **Ajouter**.
+5. Allez au bout de la démarche et validez l'affiliation : sans cette validation, le changement n'est pas enregistré.
 
 ## Une affiliation saisie n'apparaît pas
 

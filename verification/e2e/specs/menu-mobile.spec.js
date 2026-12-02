@@ -4,7 +4,7 @@ const { test, expect } = require('../support/fixtures');
 test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
 
 test('le menu mobile montre toutes les rubriques, la rubrique en cours en évidence', async ({ visiteur, page }) => {
-  await visiteur.ouvrir('/glossaire/');
+  await visiteur.ouvrir('/probleme/');
   await page.locator('label.md-header__button[for=__drawer]').click();
   const menu = page.locator('.md-nav--primary');
   for (const rubrique of ['Démarrer', 'Affiliations', 'Adhésions et licences', 'Facturation et comptabilité', 'Paramétrage']) {

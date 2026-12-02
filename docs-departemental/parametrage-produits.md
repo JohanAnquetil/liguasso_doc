@@ -31,4 +31,14 @@ Les **produits** sont les lignes que vous facturez aux associations : adhésions
 !!! warning "Choisir la bonne famille de tarif"
     Pour qu'un produit que vous créez apparaisse dans vos factures, choisissez la famille **AUTRE - Autres produits**.
 
+## Modifier le prix d'un produit
+
+Les prix se modifient dans un autre écran, qui regroupe les tarifs de tous les produits : dans le menu, cliquez sur **Paramétrage**, puis sur **Facturation**, puis sur **Gestion des tarifs**.
+
+1. Retrouvez le tarif du produit dans la liste.
+2. Cliquez sur l'icône crayon de sa ligne.
+3. Saisissez le nouveau prix et enregistrez.
+
+## Étape suivante
+
 Le produit est ensuite disponible dans [Facturation et règlements](facturation.md). Pensez à lui associer ses comptes dans le [plan comptable des produits](parametrage-plans-comptables.md).

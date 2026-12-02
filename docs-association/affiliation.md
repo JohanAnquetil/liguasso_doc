@@ -10,6 +10,11 @@ Chaque saison, l'association renouvelle son affiliation à la Ligue de l'enseign
 
 ![Bouton Renouveler son affiliation](img/affiliation-renouveler.png)
 
+## Tuto vidéo : affilier son association
+
+!!! video "Affilier son association"
+    https://vimeo.com/1206472283/9edacda4db · 4 min
+
 ## Les étapes communes
 
 À chaque étape, vérifiez les informations et corrigez ce qui a changé. Les champs marqués d'un astérisque **\*** sont obligatoires pour passer à l'étape suivante.
@@ -85,7 +90,7 @@ Si la personne ajoutée existe déjà dans Ligu'asso, par exemple comme adhéren
     ![Caractéristique de l'association](img/usep-caracteristiques.png)
 
     !!! tip
-        Renseignez chaque école rattachée : c'est nécessaire pour souscrire au contrat d'établissement.
+        Renseignez chaque école rattachée : c'est nécessaire pour souscrire au contrat d'établissement. Une école peut aussi y souscrire plus tard : voir [Souscrire au contrat d'établissement](affiliation-contrat-etablissement.md).
 
     **Comité directeur.** Indiquez sa composition. Selon les statuts de l'USEP, il comprend pour une part des enfants scolarisés.
 

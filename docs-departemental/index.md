@@ -11,9 +11,6 @@ hide:
 
 Affilier une association, valider des adhésions, facturer, exporter vers la comptabilité : tout est expliqué pas à pas, avec des captures d'écran.
 
-[Créer une affiliation](affiliations-creer.md){ .md-button .md-button--primary }
-[Ça ne marche pas comme prévu ?](probleme.md){ .md-button }
-
 </div>
 
 ## En vidéo
@@ -60,6 +57,48 @@ Vous préfacturez, suivez les règlements, puis exportez les écritures vers vot
 [**Facturation et règlements**<br><span>Préfacturer, suivre les règlements, faire une remise</span>](facturation.md)
 [**Transfert comptable**<br><span>Exporter les écritures vers votre logiciel</span>](comptabilite.md)
 [**Limitations connues**<br><span>Ce qui ne marche pas encore, et comment faire en attendant</span>](limitations.md)
+</div>
+
+## Questions fréquentes
+
+<div class="faq" markdown>
+
+### Affiliations
+
+??? question "Comment remplacer un membre du bureau d'une association ?"
+    On ne modifie pas le nom d'un membre du bureau : on **supprime** la personne qui occupe le poste, puis on **ajoute** la nouvelle. Changer le nom, le prénom ou la date de naissance transférerait les accès de l'ancien membre au nouveau.
+
+    1. Dans **Affiliation** > **Gérer les affiliations**, recherchez l'association, puis cliquez sur le bouton de modification.
+    2. À l'étape **Bureau et référents**, supprimez le membre qui occupe le poste.
+    3. Ajoutez la nouvelle personne au même poste avec **Ajouter**.
+    4. **Allez au bout de la démarche** et validez la nouvelle affiliation : sans cette validation, le changement n'est pas enregistré.
+
+    → [Corriger une affiliation](affiliations-corriger.md#remplacer-ou-supprimer-un-membre-du-bureau)
+
+### Facturation et comptabilité
+
+??? question "Une pièce est déséquilibrée de quelques centimes dans le transfert comptable : pourquoi ?"
+    C'est un **problème connu**, il ne vient pas d'une erreur de votre part.
+
+    Dans certains cas, Ligu'asso arrondit les montants différemment entre le total de la facture et ses lignes de détail (ventilation entre les quote-parts fédé, Ligue, UFOLEP/USEP, assurance…). Il peut alors y avoir un écart de quelques centimes entre le débit et le crédit d'une même pièce. Cela arrive surtout quand un tarif a été modifié en cours de saison.
+
+    Le prestataire est en train de corriger le problème. **Vous n'avez rien à faire** : les pièces concernées seront corrigées une fois le correctif livré.
+
+    Un écart de **plusieurs euros** n'a pas la même origine (ligne manquante, compte non renseigné…) : dans ce cas, [contactez le support](mailto:support.liguasso@laligue.org).
+
+??? question "Mon produit n'apparaît pas dans la facture que je suis en train d'éditer"
+    Ouvrez le produit dans **Paramétrage** > **Facturation** > **Gestion des produits** et vérifiez sa **Famille de tarif** : elle doit être **AUTRE - Autres produits**. Avec une autre famille (adhésion, affiliation), le produit ne peut pas être ajouté à une facture.
+
+    Si le produit n'apparaît pas non plus dans la liste des produits, décochez **Mes produits** et **Produits calculés**, puis relancez la recherche. → [Créer et gérer les produits facturés](parametrage-produits.md)
+
+??? question "Mon produit ne passe pas en compte d'attente"
+    Deux réglages sont nécessaires :
+
+    1. dans **Paramétrage** > **Comptabilité** > **Paramétres comptables**, pour la structure concernée (LIGUE, UFOLEP ou USEP), activez l'option **Compte d'attente pour facturation de juin à décembre** ;
+    2. dans le **Plan comptable des produits**, vérifiez que le produit a bien un **compte d'attente**.
+
+    Attention : Ligu'asso applique à tort le compte d'attente dès juin, au lieu de septembre. → [Paramètres comptables](parametrage-comptable.md)
+
 </div>
 
 <div class="contact" markdown>

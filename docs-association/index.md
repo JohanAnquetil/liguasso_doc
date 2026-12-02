@@ -28,6 +28,8 @@ Bienvenue dans le guide d'utilisation de Ligu'asso pour les **responsables d'ass
 !!! tip "À retenir"
     L'association **saisit et transmet** ; la fédération départementale **valide**. Pour une question sur l'affiliation, les identifiants ou une validation, adressez-vous d'abord à votre fédération.
 
+<!-- Glossaire en relecture (draft_docs dans mkdocs.association.yml) : remettre cette section à sa publication.
 ## Les mots à connaître
 
 Affiliation, licence, lot, TIPO, UFOPASS, code UAI… Le [glossaire](glossaire.md) les explique en une phrase.
+-->

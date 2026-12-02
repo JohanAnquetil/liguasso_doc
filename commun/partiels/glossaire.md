@@ -42,8 +42,8 @@ Socioculturels**, **Licenciés Ufolep**, **Licenciés Usep Enfant** ou **Adhére
 
 ## Lot
 
-Ensemble d'adhésions traitées ensemble. Chaque fichier importé forme un lot, et la fédération peut
-créer un lot pour valider de nombreuses adhésions en une fois. Les adhésions importées
+Ensemble d'adhésions traitées ensemble. Chaque fichier importé forme un lot, et l'association peut
+aussi créer un lot pour transmettre de nombreuses adhésions à la fédération en une fois. Les adhésions importées
 n'apparaissent dans **Gérer les adhésions** qu'une fois validées.
 
 ## TIPO

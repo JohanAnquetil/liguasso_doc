@@ -4,7 +4,7 @@ const { test, expect } = require('../support/fixtures');
 test.describe('Une fiche du guide', () => {
   test('commence par son encadré « Accès » et propose Modifier et PDF', async ({ visiteur }) => {
     await visiteur.ouvrir('/adhesions-valider/');
-    await expect(visiteur.encadreAcces).toContainText('Dans le menu, cliquez sur Adhésion, puis sur Lots');
+    await expect(visiteur.encadreAcces).toContainText('Dans le menu, cliquez sur le bouton Adhésion, puis sur Lots');
     await expect(visiteur.boutonModifier).toBeVisible();
     await expect(visiteur.boutonPdf).toBeVisible();
   });

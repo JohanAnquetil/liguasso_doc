@@ -5,6 +5,14 @@
 
 L'import crée ou renouvelle de nombreuses adhésions en une seule fois, à partir d'un fichier Excel ou CSV, et les transmet directement à votre fédération.
 
+!!! video "Importer un fichier de licences (UFOLEP)"
+    https://www.youtube-nocookie.com/embed/lMVnP_gSw5U · 7 min
+    Exemple avec des licences UFOLEP : choisir la catégorie et les activités, déposer le fichier CSV, puis vérifier et valider l'import.
+
+!!! video "Importer un fichier d'adhésions socioculturelles (Ligue)"
+    https://www.youtube-nocookie.com/embed/ctAR6gEZM20 · 6 min
+    Même démarche pour des adhérents socioculturels.
+
 === "Adhérents et licenciés"
 
     **Étape 1.** La **Saison** et l'**Association** sont déjà remplies. Choisissez la **Catégorie d'adhérents** (**Adhérents Socioculturels** ou **Licenciés Ufolep**) et la **Date de validation**, puis cliquez sur **suivant**.
