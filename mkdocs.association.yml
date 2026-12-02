@@ -4,13 +4,16 @@ site_description: Guide d'utilisation de Ligu'asso pour les responsables d'assoc
 docs_dir: docs-association
 site_dir: site/association
 
+# Fiches en relecture : visibles avec « mkdocs serve » (relecture locale), absentes du site publié
+draft_docs: |
+  glossaire.md
+
 nav:
   - Démarrer:
       - Bienvenue: index.md
       - Tutos vidéo: videos.md
       - Se connecter: connexion.md
       - Ça ne marche pas comme prévu: probleme.md
-      - Glossaire: glossaire.md
   - Affiliation:
       - Affilier mon association: affiliation.md
       - Valider et transmettre: affiliation-valider.md
