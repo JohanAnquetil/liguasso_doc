@@ -80,7 +80,7 @@ services:
       target: prod
       args:
         DOMAINE: ${DOMAINE:-localhost}   # adresse affichée en bas des PDF
-    ports: ["80:80", "443:443", "443:443/udp"]
+    ports: ["80:80", "443:443", "443:443/udp", "8443:8443"]   # 8443 : tableau de bord Umami
     environment:
       DOMAINE: ${DOMAINE:-localhost}
     volumes:
