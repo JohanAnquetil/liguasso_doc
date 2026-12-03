@@ -52,3 +52,10 @@ nav:
       - Paramètres comptables: parametrage-comptable.md
       - Plans comptables: parametrage-plans-comptables.md
       - Champs supplémentaires: parametrage-champs.md
+
+# Mesure d'audience anonyme (Umami sur le serveur, sans cookie) : voir hooks/audience.py
+extra:
+  audience:
+    script: https://guide-liguasso.laligue.org/stats/script.js
+    site: 5f0c6872-fd6e-4689-84de-5e2c497af2a5
+    domaines: guide-liguasso.laligue.org

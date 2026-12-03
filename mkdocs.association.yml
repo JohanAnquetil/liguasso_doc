@@ -38,3 +38,10 @@ nav:
   - Statistiques: statistiques.md
   - Rencontres USEP: rencontres.md
   - Actualités: actualites.md
+
+# Mesure d'audience anonyme (Umami sur le serveur, sans cookie) : voir hooks/audience.py
+extra:
+  audience:
+    script: https://guide-liguasso.laligue.org/stats/script.js
+    site: 9ddc2c2b-fdb7-4af6-a595-58f42a70c903
+    domaines: guide-liguasso.laligue.org
