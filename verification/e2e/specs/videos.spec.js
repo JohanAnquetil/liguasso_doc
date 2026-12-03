@@ -24,7 +24,7 @@ test.describe('Tutos vidéo', () => {
 
   test('l\'accueil et la page Tutos vidéo listent les vidéos', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.videos-grille .vignette-video')).toHaveCount(2);
+    await expect(page.locator('.videos-grille .vignette-video')).toHaveCount(3);   // au plus 3 à l'accueil (MAX_ACCUEIL)
     await page.goto('/videos/');
     const vignette = page.locator('.vignette-video', { hasText: 'Importer un fichier de demandes de licence' });
     await vignette.click();
