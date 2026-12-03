@@ -40,11 +40,13 @@ services:
       - commentaires_donnees:/donnees   # base des commentaires : à sauvegarder
     restart: unless-stopped
 
-  # Mesure d'audience Umami, en local pour essayer — tableau de bord sur http://localhost:3001
-  # (premier compte : admin / umami). Lancer avec : docker compose --profile stats up -d umami
-  # Sans cookie, sans IP conservée : voir hooks/audience.py et la page Mentions légales.
+  # Mesure d'audience Umami — sans cookie, sans IP conservée (hooks/audience.py, Mentions légales).
+  # En local : docker compose --profile stats up -d umami, tableau de bord sur http://localhost:3001.
+  # En ligne : lancé avec « prod » ; le script et l'envoi des visites passent par Caddy (/stats/),
+  # le tableau de bord n'est ouvert que sur le serveur (127.0.0.1:3001), à travers un tunnel SSH.
+  # Premier compte : admin / umami, à changer tout de suite.
   umami:
-    image: ghcr.io/umami-software/umami:latest
+    image: ghcr.io/umami-software/umami:3.5.1
     ports: ["127.0.0.1:3001:3000"]
     environment:
       DATABASE_URL: postgresql://umami:${UMAMI_DB_MOT_DE_PASSE:-umami-local}@umami-db:5432/umami
@@ -54,7 +56,7 @@ services:
     mem_limit: 350m                   # VPS de 2 Go : Umami ne doit pas gêner le guide
     depends_on: [umami-db]
     restart: unless-stopped
-    profiles: ["stats"]
+    profiles: ["stats", "prod"]
 
   umami-db:
     image: postgres:16-alpine
@@ -67,7 +69,7 @@ services:
     volumes:
       - umami_db:/var/lib/postgresql/data   # les statistiques : à conserver
     restart: unless-stopped
-    profiles: ["stats"]
+    profiles: ["stats", "prod"]
 
   # Version publiée en HTTPS, servie par Caddy — https://<DOMAINE>/association/, /departemental/ et /test/
   # Le domaine se règle dans le fichier .env du serveur : DOMAINE=doc.exemple.fr
@@ -84,7 +86,7 @@ services:
     volumes:
       - caddy_data:/data      # certificats : à conserver
       - caddy_config:/config
-    depends_on: [commentaires]
+    depends_on: [commentaires, umami]
     restart: unless-stopped
     profiles: ["prod"]
 

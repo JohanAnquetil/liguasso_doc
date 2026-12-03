@@ -4,6 +4,13 @@
 	root * /srv
 	# Service de commentaires (dossier commentaires/)
 	reverse_proxy /api/commentaires* commentaires:8000
+	# Mesure d'audience Umami : seulement le script et l'envoi des visites (le tableau de bord
+	# reste fermé, accessible par tunnel SSH sur le serveur, port 3001)
+	@umami path /stats/script.js /stats/api/send
+	handle @umami {
+		uri strip_prefix /stats
+		reverse_proxy umami:3000
+	}
 	encode zstd gzip
 	file_server
 	# Le bac à sable ne doit pas être indexé par les moteurs de recherche
