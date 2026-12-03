@@ -16,3 +16,8 @@ extra_javascript:
 # En rédaction locale, les contributions sont toujours visibles (interrupteur, voir mkdocs.base.yml)
 extra:
   contributions: true
+  # Mesure d'audience : Umami local (docker compose --profile stats up -d umami), voir hooks/audience.py
+  audience:
+    script: http://localhost:3001/script.js
+    site: 0618c663-a1a2-42d4-b610-1bd99f495e2d
+    domaines: localhost

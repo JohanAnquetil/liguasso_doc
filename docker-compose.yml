@@ -40,6 +40,31 @@ services:
       - commentaires_donnees:/donnees   # base des commentaires : à sauvegarder
     restart: unless-stopped
 
+  # Mesure d'audience Umami, en local pour essayer — tableau de bord sur http://localhost:3001
+  # (premier compte : admin / umami). Lancer avec : docker compose --profile stats up -d umami
+  # Sans cookie, sans IP conservée : voir hooks/audience.py et la page Mentions légales.
+  umami:
+    image: ghcr.io/umami-software/umami:latest
+    ports: ["127.0.0.1:3001:3000"]
+    environment:
+      DATABASE_URL: postgresql://umami:${UMAMI_DB_MOT_DE_PASSE:-umami-local}@umami-db:5432/umami
+      APP_SECRET: ${UMAMI_SECRET:-secret-local-a-changer}
+      DISABLE_TELEMETRY: 1            # Umami n'envoie rien à ses développeurs
+    depends_on: [umami-db]
+    restart: unless-stopped
+    profiles: ["stats"]
+
+  umami-db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: umami
+      POSTGRES_USER: umami
+      POSTGRES_PASSWORD: ${UMAMI_DB_MOT_DE_PASSE:-umami-local}
+    volumes:
+      - umami_db:/var/lib/postgresql/data   # les statistiques : à conserver
+    restart: unless-stopped
+    profiles: ["stats"]
+
   # Version publiée en HTTPS, servie par Caddy — https://<DOMAINE>/association/, /departemental/ et /test/
   # Le domaine se règle dans le fichier .env du serveur : DOMAINE=doc.exemple.fr
   # Sans .env (en local), Caddy sert https://localhost avec un certificat local.
@@ -63,3 +88,4 @@ volumes:
   caddy_data:
   caddy_config:
   commentaires_donnees:
+  umami_db:

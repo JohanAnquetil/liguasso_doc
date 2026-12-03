@@ -11,3 +11,11 @@ L'Association peut être contactée par courriel à l'adresse suivante : [suppor
 ## Hébergement
 
 Le site est hébergé par **OVH SAS**, 2, rue Kellermann, 59100 Roubaix, sur des serveurs situés en France.
+
+## Mesure d'audience
+
+Pour améliorer ce guide, nous mesurons sa fréquentation avec Umami, un outil hébergé par la Ligue de l'enseignement. Il ne dépose aucun cookie, ne conserve pas votre adresse IP et ne vous suit pas sur d'autres sites. Les statistiques sont anonymes : elles servent uniquement à savoir quelles pages sont utiles, ne sont transmises à personne et sont conservées 25 mois au plus.
+
+Vous pouvez refuser d'être compté. Ce choix est gardé dans ce navigateur.
+
+<button type="button" class="md-button" onclick="localStorage.setItem('umami.disabled', '1'); this.textContent = 'C\'est noté : vous n\'êtes plus compté.'; this.disabled = true;">Ne pas être compté</button>

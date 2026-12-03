@@ -70,6 +70,7 @@ hooks:
   - hooks/videos.py
   - hooks/contributions.py        # interrupteur extra.contributions
   - hooks/mentions.py             # lien « Mentions légales » du pied de page
+  - hooks/audience.py             # mesure d'audience Umami (extra.audience)
 
 extra_javascript:
   - javascripts/noyau.js            # règles communes aux scripts (en premier)
