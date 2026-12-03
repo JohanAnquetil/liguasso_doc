@@ -30,6 +30,8 @@ jobs:
 
       - name: Mettre à jour le site sur le VPS
         run: |
+          # Attention : dans ce script, toute commande qui lit l'entrée standard (docker compose exec…)
+          # doit recevoir </dev/null, sinon elle avale la suite du script, qui ne s'exécute plus.
           ssh -o StrictHostKeyChecking=yes "${{ secrets.VPS_USER }}@${{ secrets.VPS_HOST }}" 'bash -s' <<'EOF'
           set -euo pipefail
           cd /home/debian/liguasso-doc/liguasso-doc
@@ -45,7 +47,7 @@ jobs:
             DELETE FROM event_data    WHERE created_at < now() - interval '25 months';
             DELETE FROM website_event WHERE created_at < now() - interval '25 months';
             DELETE FROM session_data  WHERE created_at < now() - interval '25 months';
-            DELETE FROM session       WHERE created_at < now() - interval '25 months';" \
+            DELETE FROM session       WHERE created_at < now() - interval '25 months';" </dev/null \
             || echo "ATTENTION : purge des statistiques non faite"
           docker image prune -f
           # Sauvegarde chaque nuit à 3 h 30 des statistiques et des commentaires (outils/sauvegarde.sh),
@@ -58,6 +60,6 @@ jobs:
             echo "ATTENTION : cron absent du serveur, sauvegardes de nuit non programmées"
           fi
           crontab -l 2>/dev/null | grep 'sauvegarde' || true
-          bash outils/sauvegarde.sh || echo "ATTENTION : sauvegarde en échec"
+          bash outils/sauvegarde.sh </dev/null || echo "ATTENTION : sauvegarde en échec"
           echo "Déployé : $(git log --oneline -1)"
           EOF

@@ -11,7 +11,7 @@ cd "$(dirname "$0")/.."
 DEST="${SAUVEGARDES:-$HOME/sauvegardes}"
 mkdir -p "$DEST" && chmod 700 "$DEST"
 JOUR=$(date +%F)
-dc() { docker compose --profile prod "$@"; }
+dc() { docker compose --profile prod "$@" </dev/null; }   # </dev/null : ne rien lire de l'appelant
 erreurs=0
 
 if dc exec -T umami-db pg_dump -U umami umami | gzip > "$DEST/.umami.tmp"; then
