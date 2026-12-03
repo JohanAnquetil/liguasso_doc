@@ -38,7 +38,9 @@ nav:
       - Facturation et règlements: facturation.md
       - Remise en banque: facturation-remise.md
       - Comptabilité: comptabilite.md
-  - Statistiques et extractions: statistiques.md
+  - Statistiques et extractions:
+      - Extraire les données: statistiques.md
+      - Déclaration d'effectifs: declaration-effectifs.md
   - Rencontres USEP: rencontres.md
   - Actualités: actualites.md
   - Paramétrage:
