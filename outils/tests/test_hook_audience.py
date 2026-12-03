@@ -16,4 +16,5 @@ def test_sans_reglage_rien_n_est_ajoute():
 def test_balise_umami_dans_l_entete():
     html = audience.on_post_page("<head></head>", Objet(), {"extra": {"audience": REGLAGE}})
     assert html.startswith('<head><script defer src="https://stats.exemple.org/script.js" data-website-id="abc-123"')
-    assert 'data-domains="guide.exemple.org"' in html and 'data-do-not-track="true"' in html
+    assert 'data-domains="guide.exemple.org"' in html
+    assert "data-do-not-track" not in html            # tout le monde est compté, sauf refus explicite

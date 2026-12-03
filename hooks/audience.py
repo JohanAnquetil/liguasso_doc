@@ -9,7 +9,8 @@
 Sans ce réglage (ou sans « site »), rien n'est ajouté aux pages. Umami ne dépose aucun cookie et
 ne conserve pas l'adresse IP. Le script ajouté :
 - ne compte que les visites sur « domaines » (ni le bac à sable, ni une copie du site) ;
-- respecte le réglage « Ne pas me pister » du navigateur (data-do-not-track) ;
+- compte aussi les navigateurs réglés sur « Ne pas me pister » (choix de l'équipe : le public est
+  professionnel, et le refus reste possible avec le bouton des mentions légales) ;
 - ne compte plus un visiteur qui l'a refusé : Umami lit la clé « umami.disabled » du
   navigateur, posée par le bouton « Ne pas être compté » des mentions légales.
 """
@@ -25,7 +26,7 @@ def balise(reglage: dict | None) -> str:
     e = html.escape
     domaines = f' data-domains="{e(reglage["domaines"])}"' if reglage.get("domaines") else ""
     return (f'<script defer src="{e(reglage["script"])}" data-website-id="{e(reglage["site"])}"'
-            f'{domaines} data-do-not-track="true"></script>')
+            f'{domaines}></script>')
 
 
 def on_post_page(output, page, config, **kwargs):
