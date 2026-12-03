@@ -50,6 +50,8 @@ services:
       DATABASE_URL: postgresql://umami:${UMAMI_DB_MOT_DE_PASSE:-umami-local}@umami-db:5432/umami
       APP_SECRET: ${UMAMI_SECRET:-secret-local-a-changer}
       DISABLE_TELEMETRY: 1            # Umami n'envoie rien à ses développeurs
+      NODE_OPTIONS: --max-old-space-size=256   # reste sous le plafond ci-dessous
+    mem_limit: 350m                   # VPS de 2 Go : Umami ne doit pas gêner le guide
     depends_on: [umami-db]
     restart: unless-stopped
     profiles: ["stats"]
@@ -60,6 +62,8 @@ services:
       POSTGRES_DB: umami
       POSTGRES_USER: umami
       POSTGRES_PASSWORD: ${UMAMI_DB_MOT_DE_PASSE:-umami-local}
+    command: postgres -c shared_buffers=32MB -c max_connections=20   # base minuscule : réglages légers
+    mem_limit: 150m
     volumes:
       - umami_db:/var/lib/postgresql/data   # les statistiques : à conserver
     restart: unless-stopped
