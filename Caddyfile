@@ -16,3 +16,12 @@
 	# Le bac à sable ne doit pas être indexé par les moteurs de recherche
 	header /test/* X-Robots-Tag "noindex, nofollow"
 }
+
+# Tableau de bord Umami (statistiques), pour l'équipe : https://<nom du VPS>, protégé par le
+# compte Umami (mot de passe fort + double authentification). Le nom du VPS pointe déjà vers ce
+# serveur ; Caddy obtient son certificat tout seul. Autre adresse : STATS_DOMAINE dans le .env.
+{$STATS_DOMAINE:vps-cde9c88c.vps.ovh.net} {
+	reverse_proxy umami:3000
+	encode zstd gzip
+	header X-Robots-Tag "noindex, nofollow"
+}
