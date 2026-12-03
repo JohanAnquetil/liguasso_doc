@@ -48,5 +48,16 @@ jobs:
             DELETE FROM session       WHERE created_at < now() - interval '25 months';" \
             || echo "ATTENTION : purge des statistiques non faite"
           docker image prune -f
+          # Sauvegarde chaque nuit à 3 h 30 des statistiques et des commentaires (outils/sauvegarde.sh),
+          # dans ~/sauvegardes, 30 jours gardés ; journal : ~/sauvegardes/journal.log
+          if command -v crontab >/dev/null; then
+            mkdir -p ~/sauvegardes
+            ( crontab -l 2>/dev/null | grep -v 'outils/sauvegarde.sh' || true
+              echo "30 3 * * * bash $PWD/outils/sauvegarde.sh >> \$HOME/sauvegardes/journal.log 2>&1" ) | crontab -
+          else
+            echo "ATTENTION : cron absent du serveur, sauvegardes de nuit non programmées"
+          fi
+          crontab -l 2>/dev/null | grep 'sauvegarde' || true
+          bash outils/sauvegarde.sh || echo "ATTENTION : sauvegarde en échec"
           echo "Déployé : $(git log --oneline -1)"
           EOF
