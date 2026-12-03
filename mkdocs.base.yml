@@ -1,7 +1,8 @@
 site_author: La Ligue de l'enseignement
 copyright: >
   La Ligue de l'enseignement — UFOLEP — USEP ·
-  Support : <a href="mailto:support.liguasso@laligue.org">support.liguasso@laligue.org</a>
+  Support : <a href="mailto:support.liguasso@laligue.org">support.liguasso@laligue.org</a> ·
+  <a href="@racine/mentions-legales/">Mentions légales</a>
 
 theme:
   name: material
@@ -68,6 +69,7 @@ extra_css:
 hooks:
   - hooks/videos.py
   - hooks/contributions.py        # interrupteur extra.contributions
+  - hooks/mentions.py             # lien « Mentions légales » du pied de page
 
 extra_javascript:
   - javascripts/noyau.js            # règles communes aux scripts (en premier)

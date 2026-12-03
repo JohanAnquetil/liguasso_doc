@@ -8,6 +8,15 @@ page, bouton « Modifier » et « Proposer une nouvelle fiche ». Quand il vaut 
 absent), ces scripts ne sont pas chargés : rien n'apparaît, rien n'est supprimé.
 
 Réglage : mkdocs.base.yml pour les deux guides en ligne, mkdocs.test.yml pour le bac à sable.
+
+Une page peut aussi les refuser (mentions légales…) : en tête de la fiche,
+
+    ---
+    contributions: false
+    ---
+
+le hook y place alors un repère `.sans-contributions`, et commentaires.js (dont dépendent
+propositions.js et editeur-fiche.js) ne s'affiche pas sur cette page.
 """
 from __future__ import annotations
 
@@ -31,3 +40,12 @@ def scripts_a_charger(liste: list, contributions: bool) -> list:
 def on_config(config):
     config["extra_javascript"] = scripts_a_charger(list(config["extra_javascript"]), actives(config))
     return config
+
+
+REPERE = '<div class="sans-contributions" hidden></div>'
+
+
+def on_page_content(html, page, **kwargs):
+    if page.meta.get("contributions") is False:
+        return html + REPERE
+    return html

@@ -8,6 +8,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     var article = document.querySelector("article.md-content__inner");
     if (!article || !article.querySelector("h1")) return;
+    if (article.querySelector(".sans-contributions")) return;   // page fermée aux contributions (hooks/contributions.py)
 
     var config = document.getElementById("__config");
     var base = config ? JSON.parse(config.textContent).base : ".";

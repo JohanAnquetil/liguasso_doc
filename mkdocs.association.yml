@@ -8,6 +8,10 @@ site_dir: site/association
 draft_docs: |
   glossaire.md
 
+# Pages hors menu, accessibles par un lien (pied de page)
+not_in_nav: |
+  mentions-legales.md
+
 nav:
   - Démarrer:
       - Bienvenue: index.md

@@ -1,6 +1,7 @@
 ---
 hide:
   - toc
+contributions: false
 ---
 
 <div class="accueil-hero" markdown>

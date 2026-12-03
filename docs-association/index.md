@@ -1,3 +1,7 @@
+---
+contributions: false
+---
+
 # Guide Ligu'asso — Associations
 
 Bienvenue dans le guide d'utilisation de Ligu'asso pour les **responsables d'association** affiliées à la Ligue de l'enseignement, à l'UFOLEP ou à l'USEP : présidents, trésoriers, correspondants et gestionnaires.
