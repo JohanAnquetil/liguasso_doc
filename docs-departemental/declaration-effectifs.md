@@ -9,7 +9,7 @@ La **déclaration d'effectifs** certifie les effectifs enregistrés de votre dé
     <https://vimeo.com/1252313856> · 10 min
     Comment les effectifs sont comptés, une seule fois par structure et par adhérent, et comment les vérifier avec les extractions ou la balance comptable.
 
-[Télécharger le tableau avec les tableaux )croisés dynamiques](fichiers/sample_balance_declaration-d-effectif.xlsx){ .md-button download }
+[Télécharger le tableau avec les tableaux croisés dynamiques](fichiers/sample_balance_declaration-d-effectif.xlsx){ .md-button download }
 
 ![Menu Déclaration d'effectif](img/dep-effectifs-menu.png)
 
