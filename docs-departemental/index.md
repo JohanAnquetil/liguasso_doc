@@ -28,7 +28,7 @@ Affilier une association, valider des adhésions, facturer, exporter vers la com
 <span class="etape-num">1</span>
 **Vous paramétrez**
 
-En début de saison ou en cas de besoin, vous [créez les produits](parametrage-produits.md#creer-un-produit) qui manquent et [ajustez les prix](parametrage-produits.md#modifier-le-prix-dun-produit). Vous vérifiez aussi les [comptes tiers](parametrage-plans-comptables.md#plan-comptable-tiers-le-compte-de-chaque-association) et les plans comptables des [produits](parametrage-plans-comptables.md#plan-comptable-des-produits-les-comptes-de-chaque-produit-facture) et des [modes de règlement](parametrage-plans-comptables.md#plan-comptable-des-modes-de-reglement-ou-enregistrer-les-encaissements).
+En début de saison ou en cas de besoin, vous [créez les produits](parametrage-produits.md#creer-un-produit) qui manquent et [ajustez les prix](parametrage-produits.md#modifier-le-prix-dun-produit). Vous vérifiez aussi les plans comptables des [produits](parametrage-plans-comptables.md#plan-comptable-des-produits-les-comptes-de-chaque-produit-facture) et des [modes de règlement](parametrage-plans-comptables.md#plan-comptable-des-modes-de-reglement-ou-enregistrer-les-encaissements).
 </div>
 
 <div class="etape" markdown>
@@ -43,6 +43,8 @@ Elle remplit son affiliation et ses adhésions, puis les **transmet** à la féd
 **Vous validez**
 
 Vous contrôlez et **validez** les affiliations et les adhésions. Vous pouvez aussi saisir directement pour le compte d'une association.
+
+Pour une nouvelle association, créez son [compte tiers](parametrage-plans-comptables.md#plan-comptable-tiers-le-compte-de-chaque-association) avant de la facturer.
 </div>
 
 <div class="etape" markdown>
